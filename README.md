@@ -1,25 +1,59 @@
-# Getting Started
+# Consume Business Partner API in CAP
 
-Welcome to your new project.
+Download the EDMX file from https://api.sap.com/api/API_BUSINESS_PARTNER/overview (API Specification → EDMX) and place it inside `srv/external/`. Then run:
 
-It contains these folders and files, following our recommended project layout:
+```bash
+cds import srv/external/API_BUSINESS_PARTNER.edmx
+Create srv/service.cds:
 
-File or Folder | Purpose
----------|----------
-`app/` | content for UI frontends goes here
-`db/` | your domain models and data go here
-`srv/` | your service models and code go here
-`package.json` | project metadata and configuration
-`readme.md` | this getting started guide
+cds
+Copy code
+using { API_BUSINESS_PARTNER as external } from './external/API_BUSINESS_PARTNER';
 
+service BusinessPartnerService @(path: '/api') {
+    @readonly entity A_BusinessPartner as projection on external.A_BusinessPartner;
+    @readonly entity A_BusinessPartnerAddress as projection on external.A_BusinessPartnerAddress;
+}
+Create srv/service.js:
 
-## Next Steps
+javascript
+Copy code
+const cds = require('@sap/cds');
 
-- Open a new terminal and run `cds watch`
-- (in VS Code simply choose _**Terminal** > Run Task > cds watch_)
-- Start adding content, for example, a [db/schema.cds](db/schema.cds).
+module.exports = cds.service.impl(async function () {
+    const bp = await cds.connect.to('API_BUSINESS_PARTNER');
 
+    this.on('READ', 'A_BusinessPartner', req => bp.run(req.query));
+    this.on('READ', 'A_BusinessPartnerAddress', req => bp.run(req.query));
+});
+Add credentials in package.json (URL from Configuration Details → Sandbox URL and API Key from the same page):
 
-## Learn More
+json
 
-Learn more at https://cap.cloud.sap/docs/get-started/.
+{
+  "cds": {
+    "requires": {
+      "API_BUSINESS_PARTNER": {
+        "kind": "rest",
+        "credentials": {
+          "url": "YOUR_SANDBOX_URL",
+          "headers": {
+            "apikey": "YOUR_API_KEY"
+          }
+        }
+      }
+    }
+  }
+}
+Run the CAP service:
+
+bash
+Copy code
+cds watch
+Access the API:
+
+bash
+
+http://localhost:4004/api/A_BusinessPartner
+Your CAP service is now consuming the Business Partner API from SAP API Business Hub.
+
