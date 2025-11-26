@@ -3,11 +3,13 @@
   "version": "1.0.0",
   "description": "A simple CAP project.",
   "dependencies": {
-    "@sap/cds": "^9",
-    "express": "^4",
+    "@modelcontextprotocol/sdk": "^1.22.0",
     "@sap-cloud-sdk/connectivity": "^4",
     "@sap-cloud-sdk/http-client": "^4",
-    "@sap-cloud-sdk/resilience": "^4"
+    "@sap-cloud-sdk/resilience": "^4",
+    "@sap/cds": "^9.4.4",
+    "express": "^4",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2",
@@ -19,13 +21,14 @@
   "private": true,
   "cds": {
     "requires": {
+      "auth": "dummy",
       "API_BUSINESS_PARTNER": {
         "kind": "odata-v2",
         "model": "srv/external/API_BUSINESS_PARTNER",
-        "credentials":{
-          "url":"https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER",
-          "headers":{
-            "APIkey":"MoZGVt2CZGCM7lQ90E357Qst1Sn1AHVA"
+        "credentials": {
+          "url": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER",
+          "headers": {
+            "APIkey": "MoZGVt2CZGCM7lQ90E357Qst1Sn1AHVA"
           }
         }
       }
