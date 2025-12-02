@@ -1,25 +1,70 @@
 using { API_BUSINESS_PARTNER as bp } from './external/API_BUSINESS_PARTNER.csn';
 
 
-service PartnerService@(path:'/partners'){
-    entity Foo as projection on bp.A_SupplierWithHoldingTax;
-    entity A_BusinessPartner                as projection on bp.A_BusinessPartner;
-    entity A_BusinessPartnerAddress         as projection on bp.A_BusinessPartnerAddress;
-    entity A_AddressEmailAddress            as projection on bp.A_AddressEmailAddress;
-    entity A_AddressPhoneNumber             as projection on bp.A_AddressPhoneNumber;
-    entity A_AddressFaxNumber               as projection on bp.A_AddressFaxNumber;
-    entity A_AddressHomePageURL             as projection on bp.A_AddressHomePageURL;
-  
-
-    entity A_BusinessPartnerBank            as projection on bp.A_BusinessPartnerBank;
-    entity A_BusinessPartnerContact         as projection on bp.A_BusinessPartnerContact;
-    entity A_BPContactToAddress             as projection on bp.A_BPContactToAddress;
-    entity A_BPContactToFuncAndDept         as projection on bp.A_BPContactToFuncAndDept;
-
-    entity A_BusinessPartnerRole            as projection on bp.A_BusinessPartnerRole;
-    entity A_BusinessPartnerTaxNumber       as projection on bp.A_BusinessPartnerTaxNumber;
-
-    entity A_BuPaIndustry                   as projection on bp.A_BuPaIndustry;
-
-
+service PartnerService @(path:'/partners'){
+    entity A_AddressEmailAddress as projection on bp.A_AddressEmailAddress;
+    entity A_AddressFaxNumber as projection on bp.A_AddressFaxNumber;
+    entity A_AddressPhoneNumber as projection on bp.A_AddressPhoneNumber;
+    entity A_BPAddrDepdntIntlLocNumber as projection on bp.A_BPAddrDepdntIntlLocNumber;
+    entity A_BPAddressIndependentEmail as projection on bp.A_BPAddressIndependentEmail;
+    entity A_BPAddressIndependentFax as projection on bp.A_BPAddressIndependentFax;
+    entity A_BPAddressIndependentMobile as projection on bp.A_BPAddressIndependentMobile;
+    entity A_BPAddressIndependentPhone as projection on bp.A_BPAddressIndependentPhone;
+    entity A_BPAddressIndependentWebsite as projection on bp.A_BPAddressIndependentWebsite;
+    entity A_BPContactPersonEmlAddr as projection on bp.A_BPContactPersonEmlAddr;
+    entity A_BPContactPersonFaxNmbr as projection on bp.A_BPContactPersonFaxNmbr;
+    entity A_BPContactPersonMblNmbr as projection on bp.A_BPContactPersonMblNmbr;
+    entity A_BPContactPersonTelNmbr as projection on bp.A_BPContactPersonTelNmbr;
+    entity A_BPContactPersonWbsteURL as projection on bp.A_BPContactPersonWbsteURL;
+    entity A_BPContactToAddress as projection on bp.A_BPContactToAddress;
+    entity A_BPContactToFuncAndDept as projection on bp.A_BPContactToFuncAndDept;
+    entity A_BPCreditWorthiness as projection on bp.A_BPCreditWorthiness;
+    entity A_BPDataController as projection on bp.A_BPDataController;
+    entity A_BPEmployment as projection on bp.A_BPEmployment;
+    entity A_BPFinancialServicesExtn as projection on bp.A_BPFinancialServicesExtn;
+    entity A_BPFinancialServicesReporting as projection on bp.A_BPFinancialServicesReporting;
+    entity A_BPFiscalYearInformation as projection on bp.A_BPFiscalYearInformation;
+    entity A_BPIntlAddressVersion as projection on bp.A_BPIntlAddressVersion;
+    entity A_BPRelationship as projection on bp.A_BPRelationship;
+    entity A_BuPaAddressUsage as projection on bp.A_BuPaAddressUsage;
+    entity A_BuPaIdentification as projection on bp.A_BuPaIdentification;
+    entity A_BuPaIndustry as projection on bp.A_BuPaIndustry;
+    entity A_BusinessPartner as projection on bp.A_BusinessPartner;
+    entity A_BusinessPartnerAddress as projection on bp.A_BusinessPartnerAddress;
+    entity A_BusinessPartnerAlias as projection on bp.A_BusinessPartnerAlias;
+    entity A_BusinessPartnerBank as projection on bp.A_BusinessPartnerBank;
+    entity A_BusinessPartnerContact as projection on bp.A_BusinessPartnerContact;
+    entity A_BusinessPartnerIsBank as projection on bp.A_BusinessPartnerIsBank;
+    entity A_BusinessPartnerPaymentCard as projection on bp.A_BusinessPartnerPaymentCard;
+    entity A_AddressHomePageURL as projection on bp.A_AddressHomePageURL;
+    entity A_BusinessPartnerRating as projection on bp.A_BusinessPartnerRating;
+    entity A_BusinessPartnerRole as projection on bp.A_BusinessPartnerRole;
+    entity A_BusinessPartnerTaxNumber as projection on bp.A_BusinessPartnerTaxNumber;
+    entity A_BusPartAddrDepdntTaxNmbr as projection on bp.A_BusPartAddrDepdntTaxNmbr;
+    entity A_CustAddrDepdntExtIdentifier as projection on bp.A_CustAddrDepdntExtIdentifier;
+    entity A_CustAddrDepdntInformation as projection on bp.A_CustAddrDepdntInformation;
+    entity A_Customer as projection on bp.A_Customer;
+    entity A_CustomerCompany as projection on bp.A_CustomerCompany;
+    entity A_CustomerCompanyText as projection on bp.A_CustomerCompanyText;
+    entity A_CustomerDunning as projection on bp.A_CustomerDunning;
+    entity A_CustomerSalesArea as projection on bp.A_CustomerSalesArea;
+    entity A_CustomerSalesAreaTax as projection on bp.A_CustomerSalesAreaTax;
+    entity A_CustomerSalesAreaText as projection on bp.A_CustomerSalesAreaText;
+    entity A_CustomerTaxGrouping as projection on bp.A_CustomerTaxGrouping;
+    entity A_CustomerText as projection on bp.A_CustomerText;
+    entity A_CustomerUnloadingPoint as projection on bp.A_CustomerUnloadingPoint;
+    entity A_CustomerWithHoldingTax as projection on bp.A_CustomerWithHoldingTax;
+    entity A_CustSalesPartnerFunc as projection on bp.A_CustSalesPartnerFunc;
+    entity A_CustSlsAreaAddrDepdntInfo as projection on bp.A_CustSlsAreaAddrDepdntInfo;
+    entity A_CustSlsAreaAddrDepdntTaxInfo as projection on bp.A_CustSlsAreaAddrDepdntTaxInfo;
+    entity A_CustUnldgPtAddrDepdntInfo as projection on bp.A_CustUnldgPtAddrDepdntInfo;
+    entity A_Supplier as projection on bp.A_Supplier;
+    entity A_SupplierCompany as projection on bp.A_SupplierCompany;
+    entity A_SupplierCompanyText as projection on bp.A_SupplierCompanyText;
+    entity A_SupplierDunning as projection on bp.A_SupplierDunning;
+    entity A_SupplierPartnerFunc as projection on bp.A_SupplierPartnerFunc;
+    entity A_SupplierPurchasingOrg as projection on bp.A_SupplierPurchasingOrg;
+    entity A_SupplierPurchasingOrgText as projection on bp.A_SupplierPurchasingOrgText;
+    entity A_SupplierText as projection on bp.A_SupplierText;
+    entity A_SupplierWithHoldingTax as projection on bp.A_SupplierWithHoldingTax;
 }

@@ -1,0 +1,4229 @@
+@server=http://localhost:4004
+
+
+### A_AddressEmailAddress
+# @name A_AddressEmailAddress_GET
+GET {{server}}/partners/A_AddressEmailAddress
+
+
+
+### A_AddressEmailAddress
+# @name A_AddressEmailAddress_POST
+POST {{server}}/mcp
+Accept: application/json, text/event-stream
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "resources/read",
+  "params": {
+    "uri": "file:///schema/csn"
+  }
+}
+
+
+### A_AddressEmailAddress
+# @name A_AddressEmailAddress_PATCH
+PATCH {{server}}/partners/A_AddressEmailAddress(AddressID='ss-8154188',Person='ss-8154188',OrdinalNumber='188')
+Content-Type: application/json
+
+{
+  "AddressID": "ss-8154188",
+  "Person": "ss-8154188",
+  "OrdinalNumber": "188",
+  "IsDefaultEmailAddress": true,
+  "EmailAddress": "EmailAddress-8154188",
+  "SearchEmailAddress": "EmailAddress-8154188",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-8154188"
+}
+
+
+### A_AddressEmailAddress
+# @name A_AddressEmailAddress_DELETE
+DELETE {{server}}/partners/A_AddressEmailAddress(AddressID='ss-8154188',Person='ss-8154188',OrdinalNumber='188')
+Content-Type: application/json
+
+
+### A_AddressFaxNumber
+# @name A_AddressFaxNumber_GET
+GET {{server}}/partners/A_AddressFaxNumber
+
+
+
+### A_AddressFaxNumber
+# @name A_AddressFaxNumber_POST
+POST {{server}}/partners/A_AddressFaxNumber
+Content-Type: application/json
+
+{
+  "AddressID": "r-14129968",
+  "Person": "r-14129968",
+  "OrdinalNumber": "968",
+  "IsDefaultFaxNumber": true,
+  "FaxCountry": "968",
+  "FaxNumber": "FaxNumber-14129968",
+  "FaxNumberExtension": "n-14129968",
+  "InternationalFaxNumber": "nternationalFaxNumber-14129968",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-14129968"
+}
+
+
+### A_AddressFaxNumber
+# @name A_AddressFaxNumber_PATCH
+PATCH {{server}}/partners/A_AddressFaxNumber(AddressID='r-14129968',Person='r-14129968',OrdinalNumber='968')
+Content-Type: application/json
+
+{
+  "AddressID": "r-14129968",
+  "Person": "r-14129968",
+  "OrdinalNumber": "968",
+  "IsDefaultFaxNumber": true,
+  "FaxCountry": "968",
+  "FaxNumber": "FaxNumber-14129968",
+  "FaxNumberExtension": "n-14129968",
+  "InternationalFaxNumber": "nternationalFaxNumber-14129968",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-14129968"
+}
+
+
+### A_AddressFaxNumber
+# @name A_AddressFaxNumber_DELETE
+DELETE {{server}}/partners/A_AddressFaxNumber(AddressID='r-14129968',Person='r-14129968',OrdinalNumber='968')
+Content-Type: application/json
+
+
+### A_AddressPhoneNumber
+# @name A_AddressPhoneNumber_GET
+GET {{server}}/partners/A_AddressPhoneNumber
+
+
+
+### A_AddressPhoneNumber
+# @name A_AddressPhoneNumber_POST
+POST {{server}}/partners/A_AddressPhoneNumber
+Content-Type: application/json
+
+{
+  "AddressID": "r-29440956",
+  "Person": "r-29440956",
+  "OrdinalNumber": "956",
+  "DestinationLocationCountry": "956",
+  "IsDefaultPhoneNumber": true,
+  "PhoneNumber": "PhoneNumber-29440956",
+  "PhoneNumberExtension": "n-29440956",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-29440956",
+  "PhoneNumberType": "6",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-29440956"
+}
+
+
+### A_AddressPhoneNumber
+# @name A_AddressPhoneNumber_PATCH
+PATCH {{server}}/partners/A_AddressPhoneNumber(AddressID='r-29440956',Person='r-29440956',OrdinalNumber='956')
+Content-Type: application/json
+
+{
+  "AddressID": "r-29440956",
+  "Person": "r-29440956",
+  "OrdinalNumber": "956",
+  "DestinationLocationCountry": "956",
+  "IsDefaultPhoneNumber": true,
+  "PhoneNumber": "PhoneNumber-29440956",
+  "PhoneNumberExtension": "n-29440956",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-29440956",
+  "PhoneNumberType": "6",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-29440956"
+}
+
+
+### A_AddressPhoneNumber
+# @name A_AddressPhoneNumber_DELETE
+DELETE {{server}}/partners/A_AddressPhoneNumber(AddressID='r-29440956',Person='r-29440956',OrdinalNumber='956')
+Content-Type: application/json
+
+
+### A_BPAddrDepdntIntlLocNumber
+# @name A_BPAddrDepdntIntlLocNumber_GET
+GET {{server}}/partners/A_BPAddrDepdntIntlLocNumber
+
+
+
+### A_BPAddrDepdntIntlLocNumber
+# @name A_BPAddrDepdntIntlLocNumber_POST
+POST {{server}}/partners/A_BPAddrDepdntIntlLocNumber
+Content-Type: application/json
+
+{
+  "BusinessPartner": "er-4275572",
+  "AddressID": "er-4275572",
+  "InternationalLocationNumber1": "4275572",
+  "InternationalLocationNumber2": "75572",
+  "InternationalLocationNumber3": "2"
+}
+
+
+### A_BPAddrDepdntIntlLocNumber
+# @name A_BPAddrDepdntIntlLocNumber_PATCH
+PATCH {{server}}/partners/A_BPAddrDepdntIntlLocNumber(BusinessPartner='er-4275572',AddressID='er-4275572')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "er-4275572",
+  "AddressID": "er-4275572",
+  "InternationalLocationNumber1": "4275572",
+  "InternationalLocationNumber2": "75572",
+  "InternationalLocationNumber3": "2"
+}
+
+
+### A_BPAddrDepdntIntlLocNumber
+# @name A_BPAddrDepdntIntlLocNumber_DELETE
+DELETE {{server}}/partners/A_BPAddrDepdntIntlLocNumber(BusinessPartner='er-4275572',AddressID='er-4275572')
+Content-Type: application/json
+
+
+### A_BPAddressIndependentEmail
+# @name A_BPAddressIndependentEmail_GET
+GET {{server}}/partners/A_BPAddressIndependentEmail
+
+
+
+### A_BPAddressIndependentEmail
+# @name A_BPAddressIndependentEmail_POST
+POST {{server}}/partners/A_BPAddressIndependentEmail
+Content-Type: application/json
+
+{
+  "BusinessPartner": "l-28780284",
+  "AddressID": "l-28780284",
+  "Person": "l-28780284",
+  "OrdinalNumber": "284",
+  "EmailAddress": "EmailAddress-28780284",
+  "IsDefaultEmailAddress": true,
+  "ValidityStartDate": "2013-08-02",
+  "ValidityEndDate": "2018-12-04"
+}
+
+
+### A_BPAddressIndependentEmail
+# @name A_BPAddressIndependentEmail_PATCH
+PATCH {{server}}/partners/A_BPAddressIndependentEmail(BusinessPartner='l-28780284',AddressID='l-28780284',Person='l-28780284',OrdinalNumber='284')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "l-28780284",
+  "AddressID": "l-28780284",
+  "Person": "l-28780284",
+  "OrdinalNumber": "284",
+  "EmailAddress": "EmailAddress-28780284",
+  "IsDefaultEmailAddress": true,
+  "ValidityStartDate": "2013-08-02",
+  "ValidityEndDate": "2018-12-04"
+}
+
+
+### A_BPAddressIndependentEmail
+# @name A_BPAddressIndependentEmail_DELETE
+DELETE {{server}}/partners/A_BPAddressIndependentEmail(BusinessPartner='l-28780284',AddressID='l-28780284',Person='l-28780284',OrdinalNumber='284')
+Content-Type: application/json
+
+
+### A_BPAddressIndependentFax
+# @name A_BPAddressIndependentFax_GET
+GET {{server}}/partners/A_BPAddressIndependentFax
+
+
+
+### A_BPAddressIndependentFax
+# @name A_BPAddressIndependentFax_POST
+POST {{server}}/partners/A_BPAddressIndependentFax
+Content-Type: application/json
+
+{
+  "BusinessPartner": "x-30944240",
+  "AddressID": "x-30944240",
+  "Person": "x-30944240",
+  "OrdinalNumber": "240",
+  "FaxCountry": "240",
+  "FaxAreaCodeSubscriberNumber": "aCodeSubscriberNumber-30944240",
+  "FaxNumberExtension": "n-30944240",
+  "InternationalFaxNumber": "nternationalFaxNumber-30944240",
+  "IsDefaultFaxNumber": true,
+  "ValidityEndDate": "2018-08-26",
+  "ValidityStartDate": "2018-09-16"
+}
+
+
+### A_BPAddressIndependentFax
+# @name A_BPAddressIndependentFax_PATCH
+PATCH {{server}}/partners/A_BPAddressIndependentFax(BusinessPartner='x-30944240',AddressID='x-30944240',Person='x-30944240',OrdinalNumber='240')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "x-30944240",
+  "AddressID": "x-30944240",
+  "Person": "x-30944240",
+  "OrdinalNumber": "240",
+  "FaxCountry": "240",
+  "FaxAreaCodeSubscriberNumber": "aCodeSubscriberNumber-30944240",
+  "FaxNumberExtension": "n-30944240",
+  "InternationalFaxNumber": "nternationalFaxNumber-30944240",
+  "IsDefaultFaxNumber": true,
+  "ValidityEndDate": "2018-08-26",
+  "ValidityStartDate": "2018-09-16"
+}
+
+
+### A_BPAddressIndependentFax
+# @name A_BPAddressIndependentFax_DELETE
+DELETE {{server}}/partners/A_BPAddressIndependentFax(BusinessPartner='x-30944240',AddressID='x-30944240',Person='x-30944240',OrdinalNumber='240')
+Content-Type: application/json
+
+
+### A_BPAddressIndependentMobile
+# @name A_BPAddressIndependentMobile_GET
+GET {{server}}/partners/A_BPAddressIndependentMobile
+
+
+
+### A_BPAddressIndependentMobile
+# @name A_BPAddressIndependentMobile_POST
+POST {{server}}/partners/A_BPAddressIndependentMobile
+Content-Type: application/json
+
+{
+  "BusinessPartner": "e-16738991",
+  "AddressID": "e-16738991",
+  "Person": "e-16738991",
+  "OrdinalNumber": "991",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-16738991",
+  "IsDefaultPhoneNumber": false,
+  "MobilePhoneCountry": "991",
+  "MobilePhoneNumber": "MobilePhoneNumber-16738991",
+  "PhoneNumberExtension": "n-16738991",
+  "PhoneNumberType": "1",
+  "ValidityStartDate": "2003-11-23",
+  "ValidityEndDate": "2016-02-20"
+}
+
+
+### A_BPAddressIndependentMobile
+# @name A_BPAddressIndependentMobile_PATCH
+PATCH {{server}}/partners/A_BPAddressIndependentMobile(BusinessPartner='e-16738991',AddressID='e-16738991',Person='e-16738991',OrdinalNumber='991')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "e-16738991",
+  "AddressID": "e-16738991",
+  "Person": "e-16738991",
+  "OrdinalNumber": "991",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-16738991",
+  "IsDefaultPhoneNumber": false,
+  "MobilePhoneCountry": "991",
+  "MobilePhoneNumber": "MobilePhoneNumber-16738991",
+  "PhoneNumberExtension": "n-16738991",
+  "PhoneNumberType": "1",
+  "ValidityStartDate": "2003-11-23",
+  "ValidityEndDate": "2016-02-20"
+}
+
+
+### A_BPAddressIndependentMobile
+# @name A_BPAddressIndependentMobile_DELETE
+DELETE {{server}}/partners/A_BPAddressIndependentMobile(BusinessPartner='e-16738991',AddressID='e-16738991',Person='e-16738991',OrdinalNumber='991')
+Content-Type: application/json
+
+
+### A_BPAddressIndependentPhone
+# @name A_BPAddressIndependentPhone_GET
+GET {{server}}/partners/A_BPAddressIndependentPhone
+
+
+
+### A_BPAddressIndependentPhone
+# @name A_BPAddressIndependentPhone_POST
+POST {{server}}/partners/A_BPAddressIndependentPhone
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ne-6938547",
+  "AddressID": "ne-6938547",
+  "Person": "ne-6938547",
+  "OrdinalNumber": "547",
+  "DestinationLocationCountry": "547",
+  "InternationalPhoneNumber": "ternationalPhoneNumber-6938547",
+  "IsDefaultPhoneNumber": false,
+  "PhoneNumber": "PhoneNumber-6938547",
+  "PhoneNumberExtension": "on-6938547",
+  "PhoneNumberType": "7",
+  "ValidityStartDate": "2018-08-03",
+  "ValidityEndDate": "2002-10-13"
+}
+
+
+### A_BPAddressIndependentPhone
+# @name A_BPAddressIndependentPhone_PATCH
+PATCH {{server}}/partners/A_BPAddressIndependentPhone(BusinessPartner='ne-6938547',AddressID='ne-6938547',Person='ne-6938547',OrdinalNumber='547')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ne-6938547",
+  "AddressID": "ne-6938547",
+  "Person": "ne-6938547",
+  "OrdinalNumber": "547",
+  "DestinationLocationCountry": "547",
+  "InternationalPhoneNumber": "ternationalPhoneNumber-6938547",
+  "IsDefaultPhoneNumber": false,
+  "PhoneNumber": "PhoneNumber-6938547",
+  "PhoneNumberExtension": "on-6938547",
+  "PhoneNumberType": "7",
+  "ValidityStartDate": "2018-08-03",
+  "ValidityEndDate": "2002-10-13"
+}
+
+
+### A_BPAddressIndependentPhone
+# @name A_BPAddressIndependentPhone_DELETE
+DELETE {{server}}/partners/A_BPAddressIndependentPhone(BusinessPartner='ne-6938547',AddressID='ne-6938547',Person='ne-6938547',OrdinalNumber='547')
+Content-Type: application/json
+
+
+### A_BPAddressIndependentWebsite
+# @name A_BPAddressIndependentWebsite_GET
+GET {{server}}/partners/A_BPAddressIndependentWebsite
+
+
+
+### A_BPAddressIndependentWebsite
+# @name A_BPAddressIndependentWebsite_POST
+POST {{server}}/partners/A_BPAddressIndependentWebsite
+Content-Type: application/json
+
+{
+  "BusinessPartner": "te-6924853",
+  "AddressID": "te-6924853",
+  "Person": "te-6924853",
+  "OrdinalNumber": "853",
+  "IsDefaultURLAddress": false,
+  "URLFieldLength": 0,
+  "WebsiteURL": "WebsiteURL-6924853"
+}
+
+
+### A_BPAddressIndependentWebsite
+# @name A_BPAddressIndependentWebsite_PATCH
+PATCH {{server}}/partners/A_BPAddressIndependentWebsite(BusinessPartner='te-6924853',AddressID='te-6924853',Person='te-6924853',OrdinalNumber='853')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "te-6924853",
+  "AddressID": "te-6924853",
+  "Person": "te-6924853",
+  "OrdinalNumber": "853",
+  "IsDefaultURLAddress": false,
+  "URLFieldLength": 0,
+  "WebsiteURL": "WebsiteURL-6924853"
+}
+
+
+### A_BPAddressIndependentWebsite
+# @name A_BPAddressIndependentWebsite_DELETE
+DELETE {{server}}/partners/A_BPAddressIndependentWebsite(BusinessPartner='te-6924853',AddressID='te-6924853',Person='te-6924853',OrdinalNumber='853')
+Content-Type: application/json
+
+
+### A_BPContactPersonEmlAddr
+# @name A_BPContactPersonEmlAddr_GET
+GET {{server}}/partners/A_BPContactPersonEmlAddr
+
+
+
+### A_BPContactPersonEmlAddr
+# @name A_BPContactPersonEmlAddr_POST
+POST {{server}}/partners/A_BPContactPersonEmlAddr
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ddr-12683781",
+  "BusinessPartnerCompany": "r-12683781",
+  "BusinessPartnerPerson": "r-12683781",
+  "ValidityEndDate": "2017-01-27",
+  "AddressID": "r-12683781",
+  "OrdinalNumber": "781",
+  "IsDefaultEmailAddress": false,
+  "EmailAddress": "EmailAddress-12683781",
+  "SearchEmailAddress": "mailAddress-12683781"
+}
+
+
+### A_BPContactPersonEmlAddr
+# @name A_BPContactPersonEmlAddr_PATCH
+PATCH {{server}}/partners/A_BPContactPersonEmlAddr(RelationshipNumber='ddr-12683781',BusinessPartnerCompany='r-12683781',BusinessPartnerPerson='r-12683781',ValidityEndDate=2017-01-27,AddressID='r-12683781',OrdinalNumber='781')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ddr-12683781",
+  "BusinessPartnerCompany": "r-12683781",
+  "BusinessPartnerPerson": "r-12683781",
+  "ValidityEndDate": "2017-01-27",
+  "AddressID": "r-12683781",
+  "OrdinalNumber": "781",
+  "IsDefaultEmailAddress": false,
+  "EmailAddress": "EmailAddress-12683781",
+  "SearchEmailAddress": "mailAddress-12683781"
+}
+
+
+### A_BPContactPersonEmlAddr
+# @name A_BPContactPersonEmlAddr_DELETE
+DELETE {{server}}/partners/A_BPContactPersonEmlAddr(RelationshipNumber='ddr-12683781',BusinessPartnerCompany='r-12683781',BusinessPartnerPerson='r-12683781',ValidityEndDate=2017-01-27,AddressID='r-12683781',OrdinalNumber='781')
+Content-Type: application/json
+
+
+### A_BPContactPersonFaxNmbr
+# @name A_BPContactPersonFaxNmbr_GET
+GET {{server}}/partners/A_BPContactPersonFaxNmbr
+
+
+
+### A_BPContactPersonFaxNmbr
+# @name A_BPContactPersonFaxNmbr_POST
+POST {{server}}/partners/A_BPContactPersonFaxNmbr
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-23521567",
+  "BusinessPartnerCompany": "r-23521567",
+  "BusinessPartnerPerson": "r-23521567",
+  "ValidityEndDate": "2009-07-20",
+  "AddressID": "r-23521567",
+  "OrdinalNumber": "567",
+  "IsDefaultFaxNumber": false,
+  "FaxCountry": "567",
+  "FaxAreaCodeSubscriberNumber": "aCodeSubscriberNumber-23521567",
+  "FaxNumberExtension": "n-23521567",
+  "InternationalFaxNumber": "nternationalFaxNumber-23521567"
+}
+
+
+### A_BPContactPersonFaxNmbr
+# @name A_BPContactPersonFaxNmbr_PATCH
+PATCH {{server}}/partners/A_BPContactPersonFaxNmbr(RelationshipNumber='mbr-23521567',BusinessPartnerCompany='r-23521567',BusinessPartnerPerson='r-23521567',ValidityEndDate=2009-07-20,AddressID='r-23521567',OrdinalNumber='567')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-23521567",
+  "BusinessPartnerCompany": "r-23521567",
+  "BusinessPartnerPerson": "r-23521567",
+  "ValidityEndDate": "2009-07-20",
+  "AddressID": "r-23521567",
+  "OrdinalNumber": "567",
+  "IsDefaultFaxNumber": false,
+  "FaxCountry": "567",
+  "FaxAreaCodeSubscriberNumber": "aCodeSubscriberNumber-23521567",
+  "FaxNumberExtension": "n-23521567",
+  "InternationalFaxNumber": "nternationalFaxNumber-23521567"
+}
+
+
+### A_BPContactPersonFaxNmbr
+# @name A_BPContactPersonFaxNmbr_DELETE
+DELETE {{server}}/partners/A_BPContactPersonFaxNmbr(RelationshipNumber='mbr-23521567',BusinessPartnerCompany='r-23521567',BusinessPartnerPerson='r-23521567',ValidityEndDate=2009-07-20,AddressID='r-23521567',OrdinalNumber='567')
+Content-Type: application/json
+
+
+### A_BPContactPersonMblNmbr
+# @name A_BPContactPersonMblNmbr_GET
+GET {{server}}/partners/A_BPContactPersonMblNmbr
+
+
+
+### A_BPContactPersonMblNmbr
+# @name A_BPContactPersonMblNmbr_POST
+POST {{server}}/partners/A_BPContactPersonMblNmbr
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-16821385",
+  "BusinessPartnerCompany": "r-16821385",
+  "BusinessPartnerPerson": "r-16821385",
+  "ValidityEndDate": "2016-06-09",
+  "AddressID": "r-16821385",
+  "OrdinalNumber": "385",
+  "IsDefaultPhoneNumber": false,
+  "DestinationLocationCountry": "385",
+  "MobilePhoneNumber": "MobilePhoneNumber-16821385",
+  "PhoneNumberExtension": "n-16821385",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-16821385",
+  "PhoneNumberType": "5"
+}
+
+
+### A_BPContactPersonMblNmbr
+# @name A_BPContactPersonMblNmbr_PATCH
+PATCH {{server}}/partners/A_BPContactPersonMblNmbr(RelationshipNumber='mbr-16821385',BusinessPartnerCompany='r-16821385',BusinessPartnerPerson='r-16821385',ValidityEndDate=2016-06-09,AddressID='r-16821385',OrdinalNumber='385')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-16821385",
+  "BusinessPartnerCompany": "r-16821385",
+  "BusinessPartnerPerson": "r-16821385",
+  "ValidityEndDate": "2016-06-09",
+  "AddressID": "r-16821385",
+  "OrdinalNumber": "385",
+  "IsDefaultPhoneNumber": false,
+  "DestinationLocationCountry": "385",
+  "MobilePhoneNumber": "MobilePhoneNumber-16821385",
+  "PhoneNumberExtension": "n-16821385",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-16821385",
+  "PhoneNumberType": "5"
+}
+
+
+### A_BPContactPersonMblNmbr
+# @name A_BPContactPersonMblNmbr_DELETE
+DELETE {{server}}/partners/A_BPContactPersonMblNmbr(RelationshipNumber='mbr-16821385',BusinessPartnerCompany='r-16821385',BusinessPartnerPerson='r-16821385',ValidityEndDate=2016-06-09,AddressID='r-16821385',OrdinalNumber='385')
+Content-Type: application/json
+
+
+### A_BPContactPersonTelNmbr
+# @name A_BPContactPersonTelNmbr_GET
+GET {{server}}/partners/A_BPContactPersonTelNmbr
+
+
+
+### A_BPContactPersonTelNmbr
+# @name A_BPContactPersonTelNmbr_POST
+POST {{server}}/partners/A_BPContactPersonTelNmbr
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-25117592",
+  "BusinessPartnerCompany": "r-25117592",
+  "BusinessPartnerPerson": "r-25117592",
+  "ValidityEndDate": "2016-09-02",
+  "AddressID": "r-25117592",
+  "OrdinalNumber": "592",
+  "IsDefaultPhoneNumber": true,
+  "DestinationLocationCountry": "592",
+  "PhoneNumber": "PhoneNumber-25117592",
+  "PhoneNumberExtension": "n-25117592",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-25117592",
+  "PhoneNumberType": "2"
+}
+
+
+### A_BPContactPersonTelNmbr
+# @name A_BPContactPersonTelNmbr_PATCH
+PATCH {{server}}/partners/A_BPContactPersonTelNmbr(RelationshipNumber='mbr-25117592',BusinessPartnerCompany='r-25117592',BusinessPartnerPerson='r-25117592',ValidityEndDate=2016-09-02,AddressID='r-25117592',OrdinalNumber='592')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "mbr-25117592",
+  "BusinessPartnerCompany": "r-25117592",
+  "BusinessPartnerPerson": "r-25117592",
+  "ValidityEndDate": "2016-09-02",
+  "AddressID": "r-25117592",
+  "OrdinalNumber": "592",
+  "IsDefaultPhoneNumber": true,
+  "DestinationLocationCountry": "592",
+  "PhoneNumber": "PhoneNumber-25117592",
+  "PhoneNumberExtension": "n-25117592",
+  "InternationalPhoneNumber": "ernationalPhoneNumber-25117592",
+  "PhoneNumberType": "2"
+}
+
+
+### A_BPContactPersonTelNmbr
+# @name A_BPContactPersonTelNmbr_DELETE
+DELETE {{server}}/partners/A_BPContactPersonTelNmbr(RelationshipNumber='mbr-25117592',BusinessPartnerCompany='r-25117592',BusinessPartnerPerson='r-25117592',ValidityEndDate=2016-09-02,AddressID='r-25117592',OrdinalNumber='592')
+Content-Type: application/json
+
+
+### A_BPContactPersonWbsteURL
+# @name A_BPContactPersonWbsteURL_GET
+GET {{server}}/partners/A_BPContactPersonWbsteURL
+
+
+
+### A_BPContactPersonWbsteURL
+# @name A_BPContactPersonWbsteURL_POST
+POST {{server}}/partners/A_BPContactPersonWbsteURL
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "URL-22825947",
+  "BusinessPartnerCompany": "L-22825947",
+  "BusinessPartnerPerson": "L-22825947",
+  "ValidityEndDate": "2015-10-07",
+  "AddressID": "L-22825947",
+  "OrdinalNumber": "947",
+  "IsDefaultURLAddress": false,
+  "SearchURLAddress": "SearchURLAddress-22825947",
+  "CommNumberIsNotUsed": false,
+  "URLFieldLength": 45,
+  "WebsiteURL": "WebsiteURL-22825947"
+}
+
+
+### A_BPContactPersonWbsteURL
+# @name A_BPContactPersonWbsteURL_PATCH
+PATCH {{server}}/partners/A_BPContactPersonWbsteURL(RelationshipNumber='URL-22825947',BusinessPartnerCompany='L-22825947',BusinessPartnerPerson='L-22825947',ValidityEndDate=2015-10-07,AddressID='L-22825947',OrdinalNumber='947')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "URL-22825947",
+  "BusinessPartnerCompany": "L-22825947",
+  "BusinessPartnerPerson": "L-22825947",
+  "ValidityEndDate": "2015-10-07",
+  "AddressID": "L-22825947",
+  "OrdinalNumber": "947",
+  "IsDefaultURLAddress": false,
+  "SearchURLAddress": "SearchURLAddress-22825947",
+  "CommNumberIsNotUsed": false,
+  "URLFieldLength": 45,
+  "WebsiteURL": "WebsiteURL-22825947"
+}
+
+
+### A_BPContactPersonWbsteURL
+# @name A_BPContactPersonWbsteURL_DELETE
+DELETE {{server}}/partners/A_BPContactPersonWbsteURL(RelationshipNumber='URL-22825947',BusinessPartnerCompany='L-22825947',BusinessPartnerPerson='L-22825947',ValidityEndDate=2015-10-07,AddressID='L-22825947',OrdinalNumber='947')
+Content-Type: application/json
+
+
+### A_BPContactToAddress
+# @name A_BPContactToAddress_GET
+GET {{server}}/partners/A_BPContactToAddress
+
+
+
+### A_BPContactToAddress
+# @name A_BPContactToAddress_POST
+POST {{server}}/partners/A_BPContactToAddress
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ess-14204888",
+  "BusinessPartnerCompany": "s-14204888",
+  "BusinessPartnerPerson": "s-14204888",
+  "ValidityEndDate": "2011-01-01",
+  "AddressID": "s-14204888",
+  "AddressNumber": "r-14204888",
+  "AdditionalStreetPrefixName": "AdditionalStreetPrefixName-14204888",
+  "AdditionalStreetSuffixName": "AdditionalStreetSuffixName-14204888",
+  "AddressTimeZone": "204888",
+  "CareOfName": "CareOfName-14204888",
+  "CityCode": "ode-14204888",
+  "CityName": "CityName-14204888",
+  "CompanyPostalCode": "e-14204888",
+  "Country": "888",
+  "County": "County-14204888",
+  "DeliveryServiceNumber": "r-14204888",
+  "DeliveryServiceTypeCode": "4888",
+  "District": "District-14204888",
+  "FormOfAddress": "4888",
+  "FullName": "FullName-14204888",
+  "HomeCityName": "HomeCityName-14204888",
+  "HouseNumber": "r-14204888",
+  "HouseNumberSupplementText": "t-14204888",
+  "Language": "88",
+  "POBox": "x-14204888",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-14204888",
+  "POBoxDeviatingCountry": "888",
+  "POBoxDeviatingRegion": "888",
+  "POBoxIsWithoutNumber": true,
+  "POBoxLobbyName": "POBoxLobbyName-14204888",
+  "POBoxPostalCode": "e-14204888",
+  "Person": "n-14204888",
+  "PostalCode": "e-14204888",
+  "PrfrdCommMediumType": "888",
+  "Region": "888",
+  "StreetName": "StreetName-14204888",
+  "StreetPrefixName": "StreetPrefixName-14204888",
+  "StreetSuffixName": "StreetSuffixName-14204888",
+  "TaxJurisdiction": "iction-14204888",
+  "TransportZone": "e-14204888",
+  "AddressRepresentationCode": "8",
+  "ContactPersonBuilding": "g-14204888",
+  "ContactPersonPrfrdCommMedium": "888",
+  "ContactRelationshipDepartment": "ContactRelationshipDepartment-14204888",
+  "ContactRelationshipFunction": "ContactRelationshipFunction-14204888",
+  "CorrespondenceShortName": "e-14204888",
+  "Floor": "r-14204888",
+  "InhouseMail": "l-14204888",
+  "IsDefaultAddress": true,
+  "RoomNumber": "r-14204888",
+  "PersonNumber": "r-14204888"
+}
+
+
+### A_BPContactToAddress
+# @name A_BPContactToAddress_PATCH
+PATCH {{server}}/partners/A_BPContactToAddress(RelationshipNumber='ess-14204888',BusinessPartnerCompany='s-14204888',BusinessPartnerPerson='s-14204888',ValidityEndDate=2011-01-01,AddressID='s-14204888')
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ess-14204888",
+  "BusinessPartnerCompany": "s-14204888",
+  "BusinessPartnerPerson": "s-14204888",
+  "ValidityEndDate": "2011-01-01",
+  "AddressID": "s-14204888",
+  "AddressNumber": "r-14204888",
+  "AdditionalStreetPrefixName": "AdditionalStreetPrefixName-14204888",
+  "AdditionalStreetSuffixName": "AdditionalStreetSuffixName-14204888",
+  "AddressTimeZone": "204888",
+  "CareOfName": "CareOfName-14204888",
+  "CityCode": "ode-14204888",
+  "CityName": "CityName-14204888",
+  "CompanyPostalCode": "e-14204888",
+  "Country": "888",
+  "County": "County-14204888",
+  "DeliveryServiceNumber": "r-14204888",
+  "DeliveryServiceTypeCode": "4888",
+  "District": "District-14204888",
+  "FormOfAddress": "4888",
+  "FullName": "FullName-14204888",
+  "HomeCityName": "HomeCityName-14204888",
+  "HouseNumber": "r-14204888",
+  "HouseNumberSupplementText": "t-14204888",
+  "Language": "88",
+  "POBox": "x-14204888",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-14204888",
+  "POBoxDeviatingCountry": "888",
+  "POBoxDeviatingRegion": "888",
+  "POBoxIsWithoutNumber": true,
+  "POBoxLobbyName": "POBoxLobbyName-14204888",
+  "POBoxPostalCode": "e-14204888",
+  "Person": "n-14204888",
+  "PostalCode": "e-14204888",
+  "PrfrdCommMediumType": "888",
+  "Region": "888",
+  "StreetName": "StreetName-14204888",
+  "StreetPrefixName": "StreetPrefixName-14204888",
+  "StreetSuffixName": "StreetSuffixName-14204888",
+  "TaxJurisdiction": "iction-14204888",
+  "TransportZone": "e-14204888",
+  "AddressRepresentationCode": "8",
+  "ContactPersonBuilding": "g-14204888",
+  "ContactPersonPrfrdCommMedium": "888",
+  "ContactRelationshipDepartment": "ContactRelationshipDepartment-14204888",
+  "ContactRelationshipFunction": "ContactRelationshipFunction-14204888",
+  "CorrespondenceShortName": "e-14204888",
+  "Floor": "r-14204888",
+  "InhouseMail": "l-14204888",
+  "IsDefaultAddress": true,
+  "RoomNumber": "r-14204888",
+  "PersonNumber": "r-14204888"
+}
+
+
+### A_BPContactToAddress
+# @name A_BPContactToAddress_DELETE
+DELETE {{server}}/partners/A_BPContactToAddress(RelationshipNumber='ess-14204888',BusinessPartnerCompany='s-14204888',BusinessPartnerPerson='s-14204888',ValidityEndDate=2011-01-01,AddressID='s-14204888')
+Content-Type: application/json
+
+
+### A_AddressHomePageURL
+# @name A_AddressHomePageURL_GET
+GET {{server}}/partners/A_AddressHomePageURL
+
+
+
+### A_AddressHomePageURL
+# @name A_AddressHomePageURL_POST
+POST {{server}}/partners/A_AddressHomePageURL
+Content-Type: application/json
+
+{
+  "AddressID": "L-19482422",
+  "Person": "L-19482422",
+  "OrdinalNumber": "422",
+  "ValidityStartDate": "2006-12-01",
+  "IsDefaultURLAddress": true,
+  "SearchURLAddress": "SearchURLAddress-19482422",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-19482422",
+  "URLFieldLength": 79,
+  "WebsiteURL": "WebsiteURL-19482422"
+}
+
+
+### A_AddressHomePageURL
+# @name A_AddressHomePageURL_PATCH
+PATCH {{server}}/partners/A_AddressHomePageURL(AddressID='L-19482422',Person='L-19482422',OrdinalNumber='422',ValidityStartDate=2006-12-01,IsDefaultURLAddress=true)
+Content-Type: application/json
+
+{
+  "AddressID": "L-19482422",
+  "Person": "L-19482422",
+  "OrdinalNumber": "422",
+  "ValidityStartDate": "2006-12-01",
+  "IsDefaultURLAddress": true,
+  "SearchURLAddress": "SearchURLAddress-19482422",
+  "AddressCommunicationRemarkText": "AddressCommunicationRemarkText-19482422",
+  "URLFieldLength": 79,
+  "WebsiteURL": "WebsiteURL-19482422"
+}
+
+
+### A_AddressHomePageURL
+# @name A_AddressHomePageURL_DELETE
+DELETE {{server}}/partners/A_AddressHomePageURL(AddressID='L-19482422',Person='L-19482422',OrdinalNumber='422',ValidityStartDate=2006-12-01,IsDefaultURLAddress=true)
+Content-Type: application/json
+
+
+### A_BPContactToFuncAndDept
+# @name A_BPContactToFuncAndDept_GET
+GET {{server}}/partners/A_BPContactToFuncAndDept
+
+
+
+### A_BPContactToFuncAndDept
+# @name A_BPContactToFuncAndDept_POST
+POST {{server}}/partners/A_BPContactToFuncAndDept
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "Dept-8888267",
+  "BusinessPartnerCompany": "pt-8888267",
+  "BusinessPartnerPerson": "pt-8888267",
+  "ValidityEndDate": "2010-12-06",
+  "ContactPersonAuthorityType": "7",
+  "ContactPersonDepartment": "8267",
+  "ContactPersonDepartmentName": "ContactPersonDepartmentName-8888267",
+  "ContactPersonFunction": "8267",
+  "ContactPersonFunctionName": "ContactPersonFunctionName-8888267",
+  "ContactPersonRemarkText": "ContactPersonRemarkText-8888267",
+  "ContactPersonVIPType": "7",
+  "EmailAddress": "EmailAddress-8888267",
+  "FaxNumber": "FaxNumber-8888267",
+  "FaxNumberExtension": "on-8888267",
+  "PhoneNumber": "PhoneNumber-8888267",
+  "PhoneNumberExtension": "on-8888267",
+  "RelationshipCategory": "888267"
+}
+
+
+### A_BPContactToFuncAndDept
+# @name A_BPContactToFuncAndDept_PATCH
+PATCH {{server}}/partners/A_BPContactToFuncAndDept(RelationshipNumber='Dept-8888267',BusinessPartnerCompany='pt-8888267',BusinessPartnerPerson='pt-8888267',ValidityEndDate=2010-12-06)
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "Dept-8888267",
+  "BusinessPartnerCompany": "pt-8888267",
+  "BusinessPartnerPerson": "pt-8888267",
+  "ValidityEndDate": "2010-12-06",
+  "ContactPersonAuthorityType": "7",
+  "ContactPersonDepartment": "8267",
+  "ContactPersonDepartmentName": "ContactPersonDepartmentName-8888267",
+  "ContactPersonFunction": "8267",
+  "ContactPersonFunctionName": "ContactPersonFunctionName-8888267",
+  "ContactPersonRemarkText": "ContactPersonRemarkText-8888267",
+  "ContactPersonVIPType": "7",
+  "EmailAddress": "EmailAddress-8888267",
+  "FaxNumber": "FaxNumber-8888267",
+  "FaxNumberExtension": "on-8888267",
+  "PhoneNumber": "PhoneNumber-8888267",
+  "PhoneNumberExtension": "on-8888267",
+  "RelationshipCategory": "888267"
+}
+
+
+### A_BPContactToFuncAndDept
+# @name A_BPContactToFuncAndDept_DELETE
+DELETE {{server}}/partners/A_BPContactToFuncAndDept(RelationshipNumber='Dept-8888267',BusinessPartnerCompany='pt-8888267',BusinessPartnerPerson='pt-8888267',ValidityEndDate=2010-12-06)
+Content-Type: application/json
+
+
+### A_BPCreditWorthiness
+# @name A_BPCreditWorthiness_GET
+GET {{server}}/partners/A_BPCreditWorthiness
+
+
+
+### A_BPCreditWorthiness
+# @name A_BPCreditWorthiness_POST
+POST {{server}}/partners/A_BPCreditWorthiness
+Content-Type: application/json
+
+{
+  "BusinessPartner": "s-17535319",
+  "BusPartCreditStanding": "9",
+  "BPCreditStandingStatus": "9",
+  "CreditRatingAgency": "5319",
+  "BPCreditStandingComment": "BPCreditStandingComment-17535319",
+  "BPCreditStandingDate": "2001-12-28",
+  "BPCreditStandingRating": "319",
+  "BPLegalProceedingStatus": "19",
+  "BPLglProceedingInitiationDate": "2012-03-07",
+  "BusinessPartnerIsUnderOath": false,
+  "BusinessPartnerOathDate": "2006-05-28",
+  "BusinessPartnerIsBankrupt": false,
+  "BusinessPartnerBankruptcyDate": "2011-05-04",
+  "BPForeclosureIsInitiated": false,
+  "BPForeclosureDate": "2014-06-21",
+  "BPCrdtWrthnssAccessChkIsActive": "9"
+}
+
+
+### A_BPCreditWorthiness
+# @name A_BPCreditWorthiness_PATCH
+PATCH {{server}}/partners/A_BPCreditWorthiness/s-17535319
+Content-Type: application/json
+
+{
+  "BusinessPartner": "s-17535319",
+  "BusPartCreditStanding": "9",
+  "BPCreditStandingStatus": "9",
+  "CreditRatingAgency": "5319",
+  "BPCreditStandingComment": "BPCreditStandingComment-17535319",
+  "BPCreditStandingDate": "2001-12-28",
+  "BPCreditStandingRating": "319",
+  "BPLegalProceedingStatus": "19",
+  "BPLglProceedingInitiationDate": "2012-03-07",
+  "BusinessPartnerIsUnderOath": false,
+  "BusinessPartnerOathDate": "2006-05-28",
+  "BusinessPartnerIsBankrupt": false,
+  "BusinessPartnerBankruptcyDate": "2011-05-04",
+  "BPForeclosureIsInitiated": false,
+  "BPForeclosureDate": "2014-06-21",
+  "BPCrdtWrthnssAccessChkIsActive": "9"
+}
+
+
+### A_BPCreditWorthiness
+# @name A_BPCreditWorthiness_DELETE
+DELETE {{server}}/partners/A_BPCreditWorthiness/s-17535319
+Content-Type: application/json
+
+
+### A_BPDataController
+# @name A_BPDataController_GET
+GET {{server}}/partners/A_BPDataController
+
+
+
+### A_BPDataController
+# @name A_BPDataController_POST
+POST {{server}}/partners/A_BPDataController
+Content-Type: application/json
+
+{
+  "BusinessPartner": "r-30560226",
+  "DataController": "A_BPDataController-30560226",
+  "PurposeForPersonalData": "A_BPDataController-30560226",
+  "DataControlAssignmentStatus": "6",
+  "BPDataControllerIsDerived": "6",
+  "PurposeDerived": "6",
+  "PurposeType": "6",
+  "BusinessPurposeFlag": "6"
+}
+
+
+### A_BPDataController
+# @name A_BPDataController_PATCH
+PATCH {{server}}/partners/A_BPDataController(BusinessPartner='r-30560226',DataController='A_BPDataController-30560226',PurposeForPersonalData='A_BPDataController-30560226')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "r-30560226",
+  "DataController": "A_BPDataController-30560226",
+  "PurposeForPersonalData": "A_BPDataController-30560226",
+  "DataControlAssignmentStatus": "6",
+  "BPDataControllerIsDerived": "6",
+  "PurposeDerived": "6",
+  "PurposeType": "6",
+  "BusinessPurposeFlag": "6"
+}
+
+
+### A_BPDataController
+# @name A_BPDataController_DELETE
+DELETE {{server}}/partners/A_BPDataController(BusinessPartner='r-30560226',DataController='A_BPDataController-30560226',PurposeForPersonalData='A_BPDataController-30560226')
+Content-Type: application/json
+
+
+### A_BPEmployment
+# @name A_BPEmployment_GET
+GET {{server}}/partners/A_BPEmployment
+
+
+
+### A_BPEmployment
+# @name A_BPEmployment_POST
+POST {{server}}/partners/A_BPEmployment
+Content-Type: application/json
+
+{
+  "BusinessPartner": "t-12595077",
+  "BPEmploymentStartDate": "2021-04-22",
+  "BPEmploymentEndDate": "2006-07-01",
+  "BPEmploymentStatus": "77",
+  "BusPartEmplrIndstryCode": "e-12595077",
+  "BusinessPartnerEmployerName": "usinessPartnerEmployerName-12595077",
+  "BusinessPartnerOccupationGroup": "5077"
+}
+
+
+### A_BPEmployment
+# @name A_BPEmployment_PATCH
+PATCH {{server}}/partners/A_BPEmployment(BusinessPartner='t-12595077',BPEmploymentStartDate=2021-04-22)
+Content-Type: application/json
+
+{
+  "BusinessPartner": "t-12595077",
+  "BPEmploymentStartDate": "2021-04-22",
+  "BPEmploymentEndDate": "2006-07-01",
+  "BPEmploymentStatus": "77",
+  "BusPartEmplrIndstryCode": "e-12595077",
+  "BusinessPartnerEmployerName": "usinessPartnerEmployerName-12595077",
+  "BusinessPartnerOccupationGroup": "5077"
+}
+
+
+### A_BPEmployment
+# @name A_BPEmployment_DELETE
+DELETE {{server}}/partners/A_BPEmployment(BusinessPartner='t-12595077',BPEmploymentStartDate=2021-04-22)
+Content-Type: application/json
+
+
+### A_BPFinancialServicesExtn
+# @name A_BPFinancialServicesExtn_GET
+GET {{server}}/partners/A_BPFinancialServicesExtn
+
+
+
+### A_BPFinancialServicesExtn
+# @name A_BPFinancialServicesExtn_POST
+POST {{server}}/partners/A_BPFinancialServicesExtn
+Content-Type: application/json
+
+{
+  "BusinessPartner": "tn-2389547",
+  "BusinessPartnerIsVIP": false,
+  "TradingPartner": "389547",
+  "FactoryCalendar": "47",
+  "BusinessPartnerOfficeCountry": "547",
+  "BusinessPartnerOfficeRegion": "547",
+  "BPRegisteredOfficeName": "BPRegisteredOfficeName-2389547",
+  "BPBalanceSheetCurrency": "89547",
+  "BPLastCptlIncrAmtInBalShtCrcy": 23274974.201,
+  "BPLastCapitalIncreaseYear": "9547",
+  "BPBalanceSheetDisplayType": "7",
+  "BusinessPartnerCitizenship": "547",
+  "BPMaritalPropertyRegime": "47",
+  "BusinessPartnerIncomeCurrency": "89547",
+  "BPNumberOfChildren": 8,
+  "BPNumberOfHouseholdMembers": 43,
+  "BPAnnualNetIncAmtInIncomeCrcy": 28608810.171,
+  "BPMonthlyNetIncAmtInIncomeCrcy": 19959105.258,
+  "BPAnnualNetIncomeYear": "9547",
+  "BPMonthlyNetIncomeMonth": "47",
+  "BPMonthlyNetIncomeYear": "9547",
+  "BPPlaceOfDeathName": "BPPlaceOfDeathName-2389547",
+  "CustomerIsUnwanted": false,
+  "UndesirabilityReason": "47",
+  "UndesirabilityComment": "UndesirabilityComment-2389547",
+  "LastCustomerContactDate": "2009-02-20",
+  "BPGroupingCharacter": "er-2389547",
+  "BPLetterSalutation": "47",
+  "BusinessPartnerTargetGroup": "9547",
+  "BusinessPartnerEmployeeGroup": "9547",
+  "BusinessPartnerIsEmployee": false,
+  "BPTermnBusRelationsBankDate": "2001-07-20"
+}
+
+
+### A_BPFinancialServicesExtn
+# @name A_BPFinancialServicesExtn_PATCH
+PATCH {{server}}/partners/A_BPFinancialServicesExtn/tn-2389547
+Content-Type: application/json
+
+{
+  "BusinessPartner": "tn-2389547",
+  "BusinessPartnerIsVIP": false,
+  "TradingPartner": "389547",
+  "FactoryCalendar": "47",
+  "BusinessPartnerOfficeCountry": "547",
+  "BusinessPartnerOfficeRegion": "547",
+  "BPRegisteredOfficeName": "BPRegisteredOfficeName-2389547",
+  "BPBalanceSheetCurrency": "89547",
+  "BPLastCptlIncrAmtInBalShtCrcy": 23274974.201,
+  "BPLastCapitalIncreaseYear": "9547",
+  "BPBalanceSheetDisplayType": "7",
+  "BusinessPartnerCitizenship": "547",
+  "BPMaritalPropertyRegime": "47",
+  "BusinessPartnerIncomeCurrency": "89547",
+  "BPNumberOfChildren": 8,
+  "BPNumberOfHouseholdMembers": 43,
+  "BPAnnualNetIncAmtInIncomeCrcy": 28608810.171,
+  "BPMonthlyNetIncAmtInIncomeCrcy": 19959105.258,
+  "BPAnnualNetIncomeYear": "9547",
+  "BPMonthlyNetIncomeMonth": "47",
+  "BPMonthlyNetIncomeYear": "9547",
+  "BPPlaceOfDeathName": "BPPlaceOfDeathName-2389547",
+  "CustomerIsUnwanted": false,
+  "UndesirabilityReason": "47",
+  "UndesirabilityComment": "UndesirabilityComment-2389547",
+  "LastCustomerContactDate": "2009-02-20",
+  "BPGroupingCharacter": "er-2389547",
+  "BPLetterSalutation": "47",
+  "BusinessPartnerTargetGroup": "9547",
+  "BusinessPartnerEmployeeGroup": "9547",
+  "BusinessPartnerIsEmployee": false,
+  "BPTermnBusRelationsBankDate": "2001-07-20"
+}
+
+
+### A_BPFinancialServicesExtn
+# @name A_BPFinancialServicesExtn_DELETE
+DELETE {{server}}/partners/A_BPFinancialServicesExtn/tn-2389547
+Content-Type: application/json
+
+
+### A_BPFinancialServicesReporting
+# @name A_BPFinancialServicesReporting_GET
+GET {{server}}/partners/A_BPFinancialServicesReporting
+
+
+
+### A_BPFinancialServicesReporting
+# @name A_BPFinancialServicesReporting_POST
+POST {{server}}/partners/A_BPFinancialServicesReporting
+Content-Type: application/json
+
+{
+  "BusinessPartner": "g-12692068",
+  "BPIsNonResident": true,
+  "BPNonResidencyStartDate": "2008-03-22",
+  "BPIsMultimillionLoanRecipient": true,
+  "BPLoanReportingBorrowerNumber": "12692068",
+  "BPLoanRptgBorrowerEntityNumber": "12692068",
+  "BPCreditStandingReview": "68",
+  "BPCreditStandingReviewDate": "2011-08-17",
+  "BusinessPartnerLoanToManager": "68",
+  "BPCompanyRelationship": "8",
+  "BPLoanReportingCreditorNumber": "12692068",
+  "BPOeNBIdentNumber": "er-12692068",
+  "BPOeNBTargetGroup": "68",
+  "BPOeNBIdentNumberAssigned": "8",
+  "BPOeNBInstituteNumber": "2692068",
+  "BusinessPartnerIsOeNBInstitute": true,
+  "BusinessPartnerGroup": "rGroup-12692068",
+  "BPGroupAssignmentCategory": "8",
+  "BusinessPartnerGroupName": "BusinessPartnerGroupName-12692068",
+  "BusinessPartnerLegalEntity": "68",
+  "BPGerAstRglnRestrictedAstQuota": "8",
+  "BusinessPartnerDebtorGroup": "8",
+  "BusinessPartnerBusinessPurpose": "68",
+  "BusinessPartnerRiskGroup": "8",
+  "BPRiskGroupingDate": "2001-08-28",
+  "BPHasGroupAffiliation": true,
+  "BPIsMonetaryFinInstitution": true,
+  "BPCrdtStandingReviewIsRequired": true,
+  "BPLoanMonitoringIsRequired": true,
+  "BPHasCreditingRelief": true,
+  "BPInvestInRstrcdAstIsAuthzd": true,
+  "BPCentralBankCountryRegion": "2068"
+}
+
+
+### A_BPFinancialServicesReporting
+# @name A_BPFinancialServicesReporting_PATCH
+PATCH {{server}}/partners/A_BPFinancialServicesReporting/g-12692068
+Content-Type: application/json
+
+{
+  "BusinessPartner": "g-12692068",
+  "BPIsNonResident": true,
+  "BPNonResidencyStartDate": "2008-03-22",
+  "BPIsMultimillionLoanRecipient": true,
+  "BPLoanReportingBorrowerNumber": "12692068",
+  "BPLoanRptgBorrowerEntityNumber": "12692068",
+  "BPCreditStandingReview": "68",
+  "BPCreditStandingReviewDate": "2011-08-17",
+  "BusinessPartnerLoanToManager": "68",
+  "BPCompanyRelationship": "8",
+  "BPLoanReportingCreditorNumber": "12692068",
+  "BPOeNBIdentNumber": "er-12692068",
+  "BPOeNBTargetGroup": "68",
+  "BPOeNBIdentNumberAssigned": "8",
+  "BPOeNBInstituteNumber": "2692068",
+  "BusinessPartnerIsOeNBInstitute": true,
+  "BusinessPartnerGroup": "rGroup-12692068",
+  "BPGroupAssignmentCategory": "8",
+  "BusinessPartnerGroupName": "BusinessPartnerGroupName-12692068",
+  "BusinessPartnerLegalEntity": "68",
+  "BPGerAstRglnRestrictedAstQuota": "8",
+  "BusinessPartnerDebtorGroup": "8",
+  "BusinessPartnerBusinessPurpose": "68",
+  "BusinessPartnerRiskGroup": "8",
+  "BPRiskGroupingDate": "2001-08-28",
+  "BPHasGroupAffiliation": true,
+  "BPIsMonetaryFinInstitution": true,
+  "BPCrdtStandingReviewIsRequired": true,
+  "BPLoanMonitoringIsRequired": true,
+  "BPHasCreditingRelief": true,
+  "BPInvestInRstrcdAstIsAuthzd": true,
+  "BPCentralBankCountryRegion": "2068"
+}
+
+
+### A_BPFinancialServicesReporting
+# @name A_BPFinancialServicesReporting_DELETE
+DELETE {{server}}/partners/A_BPFinancialServicesReporting/g-12692068
+Content-Type: application/json
+
+
+### A_BPFiscalYearInformation
+# @name A_BPFiscalYearInformation_GET
+GET {{server}}/partners/A_BPFiscalYearInformation
+
+
+
+### A_BPFiscalYearInformation
+# @name A_BPFiscalYearInformation_POST
+POST {{server}}/partners/A_BPFiscalYearInformation
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ion-245747",
+  "BusinessPartnerFiscalYear": "5747",
+  "BPBalanceSheetCurrency": "45747",
+  "BPAnnualStockholderMeetingDate": "2007-06-04",
+  "BPFiscalYearStartDate": "2005-06-04",
+  "BPFiscalYearEndDate": "2013-08-04",
+  "BPFiscalYearIsClosed": false,
+  "BPFiscalYearClosingDate": "2019-03-09",
+  "BPFsclYrCnsldtdFinStatementDte": "2003-07-24",
+  "BPCapitalStockAmtInBalShtCrcy": 17815615.12,
+  "BPIssdStockCptlAmtInBalShtCrcy": 25721550.934,
+  "BPPartcipnCertAmtInBalShtCrcy": 8844260.237,
+  "BPEquityCapitalAmtInBalShtCrcy": 5923338.126,
+  "BPGrossPremiumAmtInBalShtCrcy": 16850740.285,
+  "BPNetPremiumAmtInBalShtCrcy": 14988545.255,
+  "BPAnnualSalesAmtInBalShtCrcy": 5993263.301,
+  "BPAnnualNetIncAmtInBalShtCrcy": 4696430.127,
+  "BPDividendDistrAmtInBalShtCrcy": 25315709.315,
+  "BPDebtRatioInYears": 995.383,
+  "BPAnnualPnLAmtInBalShtCrcy": 12856045.146,
+  "BPBalSheetTotalAmtInBalShtCrcy": 21187371.169,
+  "BPNumberOfEmployees": "-245747",
+  "BPCptlReserveAmtInBalShtCrcy": 18468364.658,
+  "BPLglRevnRsrvAmtInBalShtCrcy": 19562363.149,
+  "RevnRsrvOwnStkAmtInBalShtCrcy": 12309827.116,
+  "BPStatryReserveAmtInBalShtCrcy": 415689.178,
+  "BPOthRevnRsrvAmtInBalShtCrcy": 15310826.263,
+  "BPPnLCarryfwdAmtInBalShtCrcy": 4400446.179,
+  "BPSuborddLbltyAmtInBalShtCrcy": 20658933.114,
+  "BPRetOnTotalCptlEmpldInPercent": 957.63,
+  "BPDebtClearancePeriodInYears": 17.15,
+  "BPFinancingCoeffInPercent": 584.16,
+  "BPEquityRatioInPercent": 309.24
+}
+
+
+### A_BPFiscalYearInformation
+# @name A_BPFiscalYearInformation_PATCH
+PATCH {{server}}/partners/A_BPFiscalYearInformation(BusinessPartner='ion-245747',BusinessPartnerFiscalYear='5747')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ion-245747",
+  "BusinessPartnerFiscalYear": "5747",
+  "BPBalanceSheetCurrency": "45747",
+  "BPAnnualStockholderMeetingDate": "2007-06-04",
+  "BPFiscalYearStartDate": "2005-06-04",
+  "BPFiscalYearEndDate": "2013-08-04",
+  "BPFiscalYearIsClosed": false,
+  "BPFiscalYearClosingDate": "2019-03-09",
+  "BPFsclYrCnsldtdFinStatementDte": "2003-07-24",
+  "BPCapitalStockAmtInBalShtCrcy": 17815615.12,
+  "BPIssdStockCptlAmtInBalShtCrcy": 25721550.934,
+  "BPPartcipnCertAmtInBalShtCrcy": 8844260.237,
+  "BPEquityCapitalAmtInBalShtCrcy": 5923338.126,
+  "BPGrossPremiumAmtInBalShtCrcy": 16850740.285,
+  "BPNetPremiumAmtInBalShtCrcy": 14988545.255,
+  "BPAnnualSalesAmtInBalShtCrcy": 5993263.301,
+  "BPAnnualNetIncAmtInBalShtCrcy": 4696430.127,
+  "BPDividendDistrAmtInBalShtCrcy": 25315709.315,
+  "BPDebtRatioInYears": 995.383,
+  "BPAnnualPnLAmtInBalShtCrcy": 12856045.146,
+  "BPBalSheetTotalAmtInBalShtCrcy": 21187371.169,
+  "BPNumberOfEmployees": "-245747",
+  "BPCptlReserveAmtInBalShtCrcy": 18468364.658,
+  "BPLglRevnRsrvAmtInBalShtCrcy": 19562363.149,
+  "RevnRsrvOwnStkAmtInBalShtCrcy": 12309827.116,
+  "BPStatryReserveAmtInBalShtCrcy": 415689.178,
+  "BPOthRevnRsrvAmtInBalShtCrcy": 15310826.263,
+  "BPPnLCarryfwdAmtInBalShtCrcy": 4400446.179,
+  "BPSuborddLbltyAmtInBalShtCrcy": 20658933.114,
+  "BPRetOnTotalCptlEmpldInPercent": 957.63,
+  "BPDebtClearancePeriodInYears": 17.15,
+  "BPFinancingCoeffInPercent": 584.16,
+  "BPEquityRatioInPercent": 309.24
+}
+
+
+### A_BPFiscalYearInformation
+# @name A_BPFiscalYearInformation_DELETE
+DELETE {{server}}/partners/A_BPFiscalYearInformation(BusinessPartner='ion-245747',BusinessPartnerFiscalYear='5747')
+Content-Type: application/json
+
+
+### A_BPIntlAddressVersion
+# @name A_BPIntlAddressVersion_GET
+GET {{server}}/partners/A_BPIntlAddressVersion
+
+
+
+### A_BPIntlAddressVersion
+# @name A_BPIntlAddressVersion_POST
+POST {{server}}/partners/A_BPIntlAddressVersion
+Content-Type: application/json
+
+{
+  "BusinessPartner": "on-7725468",
+  "AddressID": "on-7725468",
+  "AddressRepresentationCode": "8",
+  "AddresseeFullName": "AddresseeFullName-7725468",
+  "AddressIDByExternalSystem": "ternalSystem-7725468",
+  "AddressPersonID": "ID-7725468",
+  "AddressSearchTerm1": "sSearchTerm1-7725468",
+  "AddressSearchTerm2": "sSearchTerm2-7725468",
+  "AddressTimeZone": "725468",
+  "CareOfName": "CareOfName-7725468",
+  "CityName": "CityName-7725468",
+  "CityNumber": "mber-7725468",
+  "CompanyPostalCode": "de-7725468",
+  "Country": "468",
+  "DeliveryServiceNumber": "er-7725468",
+  "DeliveryServiceTypeCode": "5468",
+  "DistrictName": "DistrictName-7725468",
+  "FormOfAddress": "5468",
+  "HouseNumber": "er-7725468",
+  "HouseNumberSupplementText": "xt-7725468",
+  "Language": "68",
+  "OrganizationName1": "OrganizationName1-7725468",
+  "OrganizationName2": "OrganizationName2-7725468",
+  "OrganizationName3": "OrganizationName3-7725468",
+  "OrganizationName4": "OrganizationName4-7725468",
+  "PersonFamilyName": "PersonFamilyName-7725468",
+  "PersonGivenName": "PersonGivenName-7725468",
+  "POBox": "ox-7725468",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-7725468",
+  "POBoxDeviatingCountry": "468",
+  "POBoxDeviatingRegion": "468",
+  "POBoxIsWithoutNumber": true,
+  "POBoxLobbyName": "POBoxLobbyName-7725468",
+  "POBoxPostalCode": "de-7725468",
+  "PostalCode": "de-7725468",
+  "PrfrdCommMediumType": "468",
+  "Region": "468",
+  "SecondaryRegion": "-7725468",
+  "SecondaryRegionName": "SecondaryRegionName-7725468",
+  "StreetName": "StreetName-7725468",
+  "StreetPrefixName1": "StreetPrefixName1-7725468",
+  "StreetPrefixName2": "StreetPrefixName2-7725468",
+  "StreetSuffixName1": "StreetSuffixName1-7725468",
+  "StreetSuffixName2": "StreetSuffixName2-7725468",
+  "TaxJurisdiction": "diction-7725468",
+  "TertiaryRegion": "-7725468",
+  "TertiaryRegionName": "TertiaryRegionName-7725468",
+  "TransportZone": "ne-7725468",
+  "VillageName": "VillageName-7725468"
+}
+
+
+### A_BPIntlAddressVersion
+# @name A_BPIntlAddressVersion_PATCH
+PATCH {{server}}/partners/A_BPIntlAddressVersion(BusinessPartner='on-7725468',AddressID='on-7725468',AddressRepresentationCode='8')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "on-7725468",
+  "AddressID": "on-7725468",
+  "AddressRepresentationCode": "8",
+  "AddresseeFullName": "AddresseeFullName-7725468",
+  "AddressIDByExternalSystem": "ternalSystem-7725468",
+  "AddressPersonID": "ID-7725468",
+  "AddressSearchTerm1": "sSearchTerm1-7725468",
+  "AddressSearchTerm2": "sSearchTerm2-7725468",
+  "AddressTimeZone": "725468",
+  "CareOfName": "CareOfName-7725468",
+  "CityName": "CityName-7725468",
+  "CityNumber": "mber-7725468",
+  "CompanyPostalCode": "de-7725468",
+  "Country": "468",
+  "DeliveryServiceNumber": "er-7725468",
+  "DeliveryServiceTypeCode": "5468",
+  "DistrictName": "DistrictName-7725468",
+  "FormOfAddress": "5468",
+  "HouseNumber": "er-7725468",
+  "HouseNumberSupplementText": "xt-7725468",
+  "Language": "68",
+  "OrganizationName1": "OrganizationName1-7725468",
+  "OrganizationName2": "OrganizationName2-7725468",
+  "OrganizationName3": "OrganizationName3-7725468",
+  "OrganizationName4": "OrganizationName4-7725468",
+  "PersonFamilyName": "PersonFamilyName-7725468",
+  "PersonGivenName": "PersonGivenName-7725468",
+  "POBox": "ox-7725468",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-7725468",
+  "POBoxDeviatingCountry": "468",
+  "POBoxDeviatingRegion": "468",
+  "POBoxIsWithoutNumber": true,
+  "POBoxLobbyName": "POBoxLobbyName-7725468",
+  "POBoxPostalCode": "de-7725468",
+  "PostalCode": "de-7725468",
+  "PrfrdCommMediumType": "468",
+  "Region": "468",
+  "SecondaryRegion": "-7725468",
+  "SecondaryRegionName": "SecondaryRegionName-7725468",
+  "StreetName": "StreetName-7725468",
+  "StreetPrefixName1": "StreetPrefixName1-7725468",
+  "StreetPrefixName2": "StreetPrefixName2-7725468",
+  "StreetSuffixName1": "StreetSuffixName1-7725468",
+  "StreetSuffixName2": "StreetSuffixName2-7725468",
+  "TaxJurisdiction": "diction-7725468",
+  "TertiaryRegion": "-7725468",
+  "TertiaryRegionName": "TertiaryRegionName-7725468",
+  "TransportZone": "ne-7725468",
+  "VillageName": "VillageName-7725468"
+}
+
+
+### A_BPIntlAddressVersion
+# @name A_BPIntlAddressVersion_DELETE
+DELETE {{server}}/partners/A_BPIntlAddressVersion(BusinessPartner='on-7725468',AddressID='on-7725468',AddressRepresentationCode='8')
+Content-Type: application/json
+
+
+### A_BPRelationship
+# @name A_BPRelationship_GET
+GET {{server}}/partners/A_BPRelationship
+
+
+
+### A_BPRelationship
+# @name A_BPRelationship_POST
+POST {{server}}/partners/A_BPRelationship
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ship-4524898",
+  "BusinessPartner1": "ip-4524898",
+  "BusinessPartner2": "ip-4524898",
+  "ValidityEndDate": "2001-04-06",
+  "ValidityStartDate": "2010-06-21",
+  "IsStandardRelationship": true,
+  "RelationshipCategory": "524898",
+  "BPRelationshipType": "4898",
+  "CreatedByUser": "User-4524898",
+  "CreationDate": "2003-09-18",
+  "CreationTime": "22:59:53",
+  "LastChangedByUser": "User-4524898",
+  "LastChangeDate": "2020-01-09",
+  "LastChangeTime": "22:59:53"
+}
+
+
+### A_BPRelationship
+# @name A_BPRelationship_PATCH
+PATCH {{server}}/partners/A_BPRelationship(RelationshipNumber='ship-4524898',BusinessPartner1='ip-4524898',BusinessPartner2='ip-4524898',ValidityEndDate=2001-04-06)
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "ship-4524898",
+  "BusinessPartner1": "ip-4524898",
+  "BusinessPartner2": "ip-4524898",
+  "ValidityEndDate": "2001-04-06",
+  "ValidityStartDate": "2010-06-21",
+  "IsStandardRelationship": true,
+  "RelationshipCategory": "524898",
+  "BPRelationshipType": "4898",
+  "CreatedByUser": "User-4524898",
+  "CreationDate": "2003-09-18",
+  "CreationTime": "22:59:53",
+  "LastChangedByUser": "User-4524898",
+  "LastChangeDate": "2020-01-09",
+  "LastChangeTime": "22:59:53"
+}
+
+
+### A_BPRelationship
+# @name A_BPRelationship_DELETE
+DELETE {{server}}/partners/A_BPRelationship(RelationshipNumber='ship-4524898',BusinessPartner1='ip-4524898',BusinessPartner2='ip-4524898',ValidityEndDate=2001-04-06)
+Content-Type: application/json
+
+
+### A_BuPaAddressUsage
+# @name A_BuPaAddressUsage_GET
+GET {{server}}/partners/A_BuPaAddressUsage
+
+
+
+### A_BuPaAddressUsage
+# @name A_BuPaAddressUsage_POST
+POST {{server}}/partners/A_BuPaAddressUsage
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ge-7386650",
+  "ValidityEndDate": "2019-02-07T00:00:00.000Z",
+  "AddressUsage": "ge-7386650",
+  "AddressID": "ge-7386650",
+  "ValidityStartDate": "2019-06-24T00:00:00.000Z",
+  "StandardUsage": true,
+  "AuthorizationGroup": "6650"
+}
+
+
+### A_BuPaAddressUsage
+# @name A_BuPaAddressUsage_PATCH
+PATCH {{server}}/partners/A_BuPaAddressUsage(BusinessPartner='ge-7386650',ValidityEndDate=2019-02-07T00:00:00.000Z,AddressUsage='ge-7386650',AddressID='ge-7386650')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "ge-7386650",
+  "ValidityEndDate": "2019-02-07T00:00:00.000Z",
+  "AddressUsage": "ge-7386650",
+  "AddressID": "ge-7386650",
+  "ValidityStartDate": "2019-06-24T00:00:00.000Z",
+  "StandardUsage": true,
+  "AuthorizationGroup": "6650"
+}
+
+
+### A_BuPaAddressUsage
+# @name A_BuPaAddressUsage_DELETE
+DELETE {{server}}/partners/A_BuPaAddressUsage(BusinessPartner='ge-7386650',ValidityEndDate=2019-02-07T00:00:00.000Z,AddressUsage='ge-7386650',AddressID='ge-7386650')
+Content-Type: application/json
+
+
+### A_BuPaIdentification
+# @name A_BuPaIdentification_GET
+GET {{server}}/partners/A_BuPaIdentification
+
+
+
+### A_BuPaIdentification
+# @name A_BuPaIdentification_POST
+POST {{server}}/partners/A_BuPaIdentification
+Content-Type: application/json
+
+{
+  "BusinessPartner": "n-22902661",
+  "BPIdentificationType": "902661",
+  "BPIdentificationNumber": "A_BuPaIdentification-22902661",
+  "BPIdnNmbrIssuingInstitute": "BPIdnNmbrIssuingInstitute-22902661",
+  "BPIdentificationEntryDate": "2016-07-01",
+  "Country": "661",
+  "Region": "661",
+  "ValidityStartDate": "2018-06-21",
+  "ValidityEndDate": "2009-09-21",
+  "AuthorizationGroup": "2661"
+}
+
+
+### A_BuPaIdentification
+# @name A_BuPaIdentification_PATCH
+PATCH {{server}}/partners/A_BuPaIdentification(BusinessPartner='n-22902661',BPIdentificationType='902661',BPIdentificationNumber='A_BuPaIdentification-22902661')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "n-22902661",
+  "BPIdentificationType": "902661",
+  "BPIdentificationNumber": "A_BuPaIdentification-22902661",
+  "BPIdnNmbrIssuingInstitute": "BPIdnNmbrIssuingInstitute-22902661",
+  "BPIdentificationEntryDate": "2016-07-01",
+  "Country": "661",
+  "Region": "661",
+  "ValidityStartDate": "2018-06-21",
+  "ValidityEndDate": "2009-09-21",
+  "AuthorizationGroup": "2661"
+}
+
+
+### A_BuPaIdentification
+# @name A_BuPaIdentification_DELETE
+DELETE {{server}}/partners/A_BuPaIdentification(BusinessPartner='n-22902661',BPIdentificationType='902661',BPIdentificationNumber='A_BuPaIdentification-22902661')
+Content-Type: application/json
+
+
+### A_BuPaIndustry
+# @name A_BuPaIndustry_GET
+GET {{server}}/partners/A_BuPaIndustry
+
+
+
+### A_BuPaIndustry
+# @name A_BuPaIndustry_POST
+POST {{server}}/partners/A_BuPaIndustry
+Content-Type: application/json
+
+{
+  "IndustrySector": "y-24788221",
+  "IndustrySystemType": "8221",
+  "BusinessPartner": "y-24788221",
+  "IsStandardIndustry": "1",
+  "IndustryKeyDescription": "IndustryKeyDescription-24788221"
+}
+
+
+### A_BuPaIndustry
+# @name A_BuPaIndustry_PATCH
+PATCH {{server}}/partners/A_BuPaIndustry(IndustrySector='y-24788221',IndustrySystemType='8221',BusinessPartner='y-24788221')
+Content-Type: application/json
+
+{
+  "IndustrySector": "y-24788221",
+  "IndustrySystemType": "8221",
+  "BusinessPartner": "y-24788221",
+  "IsStandardIndustry": "1",
+  "IndustryKeyDescription": "IndustryKeyDescription-24788221"
+}
+
+
+### A_BuPaIndustry
+# @name A_BuPaIndustry_DELETE
+DELETE {{server}}/partners/A_BuPaIndustry(IndustrySector='y-24788221',IndustrySystemType='8221',BusinessPartner='y-24788221')
+Content-Type: application/json
+
+
+### A_BusinessPartner
+# @name A_BusinessPartner_GET
+GET {{server}}/partners/A_BusinessPartner
+
+
+
+### A_BusinessPartner
+# @name A_BusinessPartner_POST
+POST {{server}}/partners/A_BusinessPartner
+Content-Type: application/json
+
+{
+  "BusinessPartner": "r-15384123",
+  "Customer": "r-15384123",
+  "Supplier": "r-15384123",
+  "AcademicTitle": "4123",
+  "AuthorizationGroup": "4123",
+  "BusinessPartnerCategory": "3",
+  "BusinessPartnerFullName": "BusinessPartnerFullName-15384123",
+  "BusinessPartnerGrouping": "4123",
+  "BusinessPartnerName": "BusinessPartnerName-15384123",
+  "BusinessPartnerUUID": "15384123-035e-4c3b-b87e-39c024e296fc",
+  "CorrespondenceLanguage": "23",
+  "CreatedByUser": "ser-15384123",
+  "CreationDate": "2006-02-06",
+  "CreationTime": "22:59:53",
+  "FirstName": "FirstName-15384123",
+  "FormOfAddress": "4123",
+  "Industry": "y-15384123",
+  "InternationalLocationNumber1": "5384123",
+  "InternationalLocationNumber2": "84123",
+  "IsFemale": false,
+  "IsMale": false,
+  "IsNaturalPerson": "3",
+  "IsSexUnknown": false,
+  "GenderCodeName": "3",
+  "Language": "23",
+  "LastChangeDate": "2008-03-31",
+  "LastChangeTime": "22:59:53",
+  "LastChangedByUser": "ser-15384123",
+  "LastName": "LastName-15384123",
+  "LegalForm": "23",
+  "OrganizationBPName1": "OrganizationBPName1-15384123",
+  "OrganizationBPName2": "OrganizationBPName2-15384123",
+  "OrganizationBPName3": "OrganizationBPName3-15384123",
+  "OrganizationBPName4": "OrganizationBPName4-15384123",
+  "OrganizationFoundationDate": "2022-06-06",
+  "OrganizationLiquidationDate": "2012-03-27",
+  "SearchTerm1": "SearchTerm1-15384123",
+  "SearchTerm2": "SearchTerm2-15384123",
+  "AdditionalLastName": "AdditionalLastName-15384123",
+  "BirthDate": "2002-05-03",
+  "BusinessPartnerBirthDateStatus": "3",
+  "BusinessPartnerBirthplaceName": "BusinessPartnerBirthplaceName-15384123",
+  "BusinessPartnerDeathDate": "2009-06-04",
+  "BusinessPartnerIsBlocked": false,
+  "BusinessPartnerType": "4123",
+  "ETag": "ETag-15384123",
+  "GroupBusinessPartnerName1": "GroupBusinessPartnerName1-15384123",
+  "GroupBusinessPartnerName2": "GroupBusinessPartnerName2-15384123",
+  "IndependentAddressID": "D-15384123",
+  "InternationalLocationNumber3": "3",
+  "MiddleName": "MiddleName-15384123",
+  "NameCountry": "123",
+  "NameFormat": "23",
+  "PersonFullName": "PersonFullName-15384123",
+  "PersonNumber": "r-15384123",
+  "IsMarkedForArchiving": false,
+  "BusinessPartnerIDByExtSystem": "ByExtSystem-15384123",
+  "BusinessPartnerPrintFormat": "3",
+  "BusinessPartnerOccupation": "4123",
+  "BusPartMaritalStatus": "3",
+  "BusPartNationality": "123",
+  "BusinessPartnerBirthName": "BusinessPartnerBirthName-15384123",
+  "BusinessPartnerSupplementName": "4123",
+  "NaturalPersonEmployerName": "NaturalPersonEmployerName-15384123",
+  "LastNamePrefix": "4123",
+  "LastNameSecondPrefix": "4123",
+  "Initials": "s-15384123",
+  "BPDataControllerIsNotRequired": false,
+  "TradingPartner": "384123",
+  "to_BPCreditWorthiness": {
+    "BusinessPartner": "s-17535319"
+  },
+  "to_BPFinServicesReporting": {
+    "BusinessPartner": "g-12692068"
+  },
+  "to_BusinessPartner": {
+    "BusinessPartner": "tn-2389547"
+  },
+  "to_BusinessPartnerIsBank": {
+    "BusinessPartner": "k-10770716"
+  },
+  "to_Customer": {
+    "Customer": "r-27607584"
+  },
+  "to_Supplier": {
+    "Supplier": "r-30640390"
+  }
+}
+
+
+### A_BusinessPartner
+# @name A_BusinessPartner_PATCH
+PATCH {{server}}/partners/A_BusinessPartner/r-15384123
+Content-Type: application/json
+
+{
+  "BusinessPartner": "r-15384123",
+  "Customer": "r-15384123",
+  "Supplier": "r-15384123",
+  "AcademicTitle": "4123",
+  "AuthorizationGroup": "4123",
+  "BusinessPartnerCategory": "3",
+  "BusinessPartnerFullName": "BusinessPartnerFullName-15384123",
+  "BusinessPartnerGrouping": "4123",
+  "BusinessPartnerName": "BusinessPartnerName-15384123",
+  "BusinessPartnerUUID": "15384123-035e-4c3b-b87e-39c024e296fc",
+  "CorrespondenceLanguage": "23",
+  "CreatedByUser": "ser-15384123",
+  "CreationDate": "2006-02-06",
+  "CreationTime": "22:59:53",
+  "FirstName": "FirstName-15384123",
+  "FormOfAddress": "4123",
+  "Industry": "y-15384123",
+  "InternationalLocationNumber1": "5384123",
+  "InternationalLocationNumber2": "84123",
+  "IsFemale": false,
+  "IsMale": false,
+  "IsNaturalPerson": "3",
+  "IsSexUnknown": false,
+  "GenderCodeName": "3",
+  "Language": "23",
+  "LastChangeDate": "2008-03-31",
+  "LastChangeTime": "22:59:53",
+  "LastChangedByUser": "ser-15384123",
+  "LastName": "LastName-15384123",
+  "LegalForm": "23",
+  "OrganizationBPName1": "OrganizationBPName1-15384123",
+  "OrganizationBPName2": "OrganizationBPName2-15384123",
+  "OrganizationBPName3": "OrganizationBPName3-15384123",
+  "OrganizationBPName4": "OrganizationBPName4-15384123",
+  "OrganizationFoundationDate": "2022-06-06",
+  "OrganizationLiquidationDate": "2012-03-27",
+  "SearchTerm1": "SearchTerm1-15384123",
+  "SearchTerm2": "SearchTerm2-15384123",
+  "AdditionalLastName": "AdditionalLastName-15384123",
+  "BirthDate": "2002-05-03",
+  "BusinessPartnerBirthDateStatus": "3",
+  "BusinessPartnerBirthplaceName": "BusinessPartnerBirthplaceName-15384123",
+  "BusinessPartnerDeathDate": "2009-06-04",
+  "BusinessPartnerIsBlocked": false,
+  "BusinessPartnerType": "4123",
+  "ETag": "ETag-15384123",
+  "GroupBusinessPartnerName1": "GroupBusinessPartnerName1-15384123",
+  "GroupBusinessPartnerName2": "GroupBusinessPartnerName2-15384123",
+  "IndependentAddressID": "D-15384123",
+  "InternationalLocationNumber3": "3",
+  "MiddleName": "MiddleName-15384123",
+  "NameCountry": "123",
+  "NameFormat": "23",
+  "PersonFullName": "PersonFullName-15384123",
+  "PersonNumber": "r-15384123",
+  "IsMarkedForArchiving": false,
+  "BusinessPartnerIDByExtSystem": "ByExtSystem-15384123",
+  "BusinessPartnerPrintFormat": "3",
+  "BusinessPartnerOccupation": "4123",
+  "BusPartMaritalStatus": "3",
+  "BusPartNationality": "123",
+  "BusinessPartnerBirthName": "BusinessPartnerBirthName-15384123",
+  "BusinessPartnerSupplementName": "4123",
+  "NaturalPersonEmployerName": "NaturalPersonEmployerName-15384123",
+  "LastNamePrefix": "4123",
+  "LastNameSecondPrefix": "4123",
+  "Initials": "s-15384123",
+  "BPDataControllerIsNotRequired": false,
+  "TradingPartner": "384123",
+  "to_BPCreditWorthiness": {
+    "BusinessPartner": "s-17535319"
+  },
+  "to_BPFinServicesReporting": {
+    "BusinessPartner": "g-12692068"
+  },
+  "to_BusinessPartner": {
+    "BusinessPartner": "tn-2389547"
+  },
+  "to_BusinessPartnerIsBank": {
+    "BusinessPartner": "k-10770716"
+  },
+  "to_Customer": {
+    "Customer": "r-27607584"
+  },
+  "to_Supplier": {
+    "Supplier": "r-30640390"
+  }
+}
+
+
+### A_BusinessPartner
+# @name A_BusinessPartner_DELETE
+DELETE {{server}}/partners/A_BusinessPartner/r-15384123
+Content-Type: application/json
+
+
+### A_BusinessPartnerAddress
+# @name A_BusinessPartnerAddress_GET
+GET {{server}}/partners/A_BusinessPartnerAddress
+
+
+
+### A_BusinessPartnerAddress
+# @name A_BusinessPartnerAddress_POST
+POST {{server}}/partners/A_BusinessPartnerAddress
+Content-Type: application/json
+
+{
+  "BusinessPartner": "s-15833371",
+  "AddressID": "s-15833371",
+  "ValidityStartDate": "2019-02-23T00:00:00.000Z",
+  "ValidityEndDate": "2000-11-16T00:00:00.000Z",
+  "AuthorizationGroup": "3371",
+  "AddressUUID": "15833371-7fd5-414a-907d-dfb7d4f89922",
+  "AdditionalStreetPrefixName": "AdditionalStreetPrefixName-15833371",
+  "AdditionalStreetSuffixName": "AdditionalStreetSuffixName-15833371",
+  "AddressTimeZone": "833371",
+  "CareOfName": "CareOfName-15833371",
+  "CityCode": "ode-15833371",
+  "CityName": "CityName-15833371",
+  "CompanyPostalCode": "e-15833371",
+  "Country": "371",
+  "County": "County-15833371",
+  "DeliveryServiceNumber": "r-15833371",
+  "DeliveryServiceTypeCode": "3371",
+  "District": "District-15833371",
+  "FormOfAddress": "3371",
+  "FullName": "FullName-15833371",
+  "HomeCityName": "HomeCityName-15833371",
+  "HouseNumber": "r-15833371",
+  "HouseNumberSupplementText": "t-15833371",
+  "Language": "71",
+  "POBox": "x-15833371",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-15833371",
+  "POBoxDeviatingCountry": "371",
+  "POBoxDeviatingRegion": "371",
+  "POBoxIsWithoutNumber": false,
+  "POBoxLobbyName": "POBoxLobbyName-15833371",
+  "POBoxPostalCode": "e-15833371",
+  "Person": "n-15833371",
+  "PostalCode": "e-15833371",
+  "PrfrdCommMediumType": "371",
+  "Region": "371",
+  "StreetName": "StreetName-15833371",
+  "StreetPrefixName": "StreetPrefixName-15833371",
+  "StreetSuffixName": "StreetSuffixName-15833371",
+  "TaxJurisdiction": "iction-15833371",
+  "TransportZone": "e-15833371",
+  "AddressIDByExternalSystem": "ernalSystem-15833371",
+  "CountyCode": "15833371",
+  "TownshipCode": "15833371",
+  "TownshipName": "TownshipName-15833371",
+  "to_BPAddrDepdntIntlLocNumber": {
+    "BusinessPartner": "er-4275572",
+    "AddressID": "er-4275572"
+  }
+}
+
+
+### A_BusinessPartnerAddress
+# @name A_BusinessPartnerAddress_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerAddress(BusinessPartner='s-15833371',AddressID='s-15833371')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "s-15833371",
+  "AddressID": "s-15833371",
+  "ValidityStartDate": "2019-02-23T00:00:00.000Z",
+  "ValidityEndDate": "2000-11-16T00:00:00.000Z",
+  "AuthorizationGroup": "3371",
+  "AddressUUID": "15833371-7fd5-414a-907d-dfb7d4f89922",
+  "AdditionalStreetPrefixName": "AdditionalStreetPrefixName-15833371",
+  "AdditionalStreetSuffixName": "AdditionalStreetSuffixName-15833371",
+  "AddressTimeZone": "833371",
+  "CareOfName": "CareOfName-15833371",
+  "CityCode": "ode-15833371",
+  "CityName": "CityName-15833371",
+  "CompanyPostalCode": "e-15833371",
+  "Country": "371",
+  "County": "County-15833371",
+  "DeliveryServiceNumber": "r-15833371",
+  "DeliveryServiceTypeCode": "3371",
+  "District": "District-15833371",
+  "FormOfAddress": "3371",
+  "FullName": "FullName-15833371",
+  "HomeCityName": "HomeCityName-15833371",
+  "HouseNumber": "r-15833371",
+  "HouseNumberSupplementText": "t-15833371",
+  "Language": "71",
+  "POBox": "x-15833371",
+  "POBoxDeviatingCityName": "POBoxDeviatingCityName-15833371",
+  "POBoxDeviatingCountry": "371",
+  "POBoxDeviatingRegion": "371",
+  "POBoxIsWithoutNumber": false,
+  "POBoxLobbyName": "POBoxLobbyName-15833371",
+  "POBoxPostalCode": "e-15833371",
+  "Person": "n-15833371",
+  "PostalCode": "e-15833371",
+  "PrfrdCommMediumType": "371",
+  "Region": "371",
+  "StreetName": "StreetName-15833371",
+  "StreetPrefixName": "StreetPrefixName-15833371",
+  "StreetSuffixName": "StreetSuffixName-15833371",
+  "TaxJurisdiction": "iction-15833371",
+  "TransportZone": "e-15833371",
+  "AddressIDByExternalSystem": "ernalSystem-15833371",
+  "CountyCode": "15833371",
+  "TownshipCode": "15833371",
+  "TownshipName": "TownshipName-15833371",
+  "to_BPAddrDepdntIntlLocNumber": {
+    "BusinessPartner": "er-4275572",
+    "AddressID": "er-4275572"
+  }
+}
+
+
+### A_BusinessPartnerAddress
+# @name A_BusinessPartnerAddress_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerAddress(BusinessPartner='s-15833371',AddressID='s-15833371')
+Content-Type: application/json
+
+
+### A_BusinessPartnerAlias
+# @name A_BusinessPartnerAlias_GET
+GET {{server}}/partners/A_BusinessPartnerAlias
+
+
+
+### A_BusinessPartnerAlias
+# @name A_BusinessPartnerAlias_POST
+POST {{server}}/partners/A_BusinessPartnerAlias
+Content-Type: application/json
+
+{
+  "BusinessPartner": "as-2693151",
+  "BPAliasPositionNumber": "151",
+  "BusinessPartnerAliasName": "BusinessPartnerAliasName-2693151"
+}
+
+
+### A_BusinessPartnerAlias
+# @name A_BusinessPartnerAlias_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerAlias(BusinessPartner='as-2693151',BPAliasPositionNumber='151')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "as-2693151",
+  "BPAliasPositionNumber": "151",
+  "BusinessPartnerAliasName": "BusinessPartnerAliasName-2693151"
+}
+
+
+### A_BusinessPartnerAlias
+# @name A_BusinessPartnerAlias_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerAlias(BusinessPartner='as-2693151',BPAliasPositionNumber='151')
+Content-Type: application/json
+
+
+### A_BusinessPartnerBank
+# @name A_BusinessPartnerBank_GET
+GET {{server}}/partners/A_BusinessPartnerBank
+
+
+
+### A_BusinessPartnerBank
+# @name A_BusinessPartnerBank_POST
+POST {{server}}/partners/A_BusinessPartnerBank
+Content-Type: application/json
+
+{
+  "BusinessPartner": "nk-1791394",
+  "BankIdentification": "1394",
+  "BankCountryKey": "394",
+  "BankName": "BankName-1791394",
+  "BankNumber": "kNumber-1791394",
+  "SWIFTCode": "ode-1791394",
+  "BankControlKey": "94",
+  "BankAccountHolderName": "BankAccountHolderName-1791394",
+  "BankAccountName": "BankAccountName-1791394",
+  "ValidityStartDate": "2016-02-28T00:00:00.000Z",
+  "ValidityEndDate": "2008-06-19T00:00:00.000Z",
+  "IBAN": "IBAN-1791394",
+  "IBANValidityStartDate": "2019-08-30",
+  "BankAccount": "ankAccount-1791394",
+  "BankAccountReferenceText": "eferenceText-1791394",
+  "CollectionAuthInd": true,
+  "CityName": "CityName-1791394",
+  "AuthorizationGroup": "1394"
+}
+
+
+### A_BusinessPartnerBank
+# @name A_BusinessPartnerBank_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerBank(BusinessPartner='nk-1791394',BankIdentification='1394')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "nk-1791394",
+  "BankIdentification": "1394",
+  "BankCountryKey": "394",
+  "BankName": "BankName-1791394",
+  "BankNumber": "kNumber-1791394",
+  "SWIFTCode": "ode-1791394",
+  "BankControlKey": "94",
+  "BankAccountHolderName": "BankAccountHolderName-1791394",
+  "BankAccountName": "BankAccountName-1791394",
+  "ValidityStartDate": "2016-02-28T00:00:00.000Z",
+  "ValidityEndDate": "2008-06-19T00:00:00.000Z",
+  "IBAN": "IBAN-1791394",
+  "IBANValidityStartDate": "2019-08-30",
+  "BankAccount": "ankAccount-1791394",
+  "BankAccountReferenceText": "eferenceText-1791394",
+  "CollectionAuthInd": true,
+  "CityName": "CityName-1791394",
+  "AuthorizationGroup": "1394"
+}
+
+
+### A_BusinessPartnerBank
+# @name A_BusinessPartnerBank_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerBank(BusinessPartner='nk-1791394',BankIdentification='1394')
+Content-Type: application/json
+
+
+### A_BusinessPartnerContact
+# @name A_BusinessPartnerContact_GET
+GET {{server}}/partners/A_BusinessPartnerContact
+
+
+
+### A_BusinessPartnerContact
+# @name A_BusinessPartnerContact_POST
+POST {{server}}/partners/A_BusinessPartnerContact
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "act-20800450",
+  "BusinessPartnerCompany": "t-20800450",
+  "BusinessPartnerPerson": "t-20800450",
+  "ValidityEndDate": "2012-11-18",
+  "ValidityStartDate": "2017-07-11",
+  "IsStandardRelationship": true,
+  "RelationshipCategory": "800450",
+  "to_ContactRelationship": {
+    "RelationshipNumber": "Dept-8888267",
+    "BusinessPartnerCompany": "pt-8888267",
+    "BusinessPartnerPerson": "pt-8888267",
+    "ValidityEndDate": "2010-12-06"
+  }
+}
+
+
+### A_BusinessPartnerContact
+# @name A_BusinessPartnerContact_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerContact(RelationshipNumber='act-20800450',BusinessPartnerCompany='t-20800450',BusinessPartnerPerson='t-20800450',ValidityEndDate=2012-11-18)
+Content-Type: application/json
+
+{
+  "RelationshipNumber": "act-20800450",
+  "BusinessPartnerCompany": "t-20800450",
+  "BusinessPartnerPerson": "t-20800450",
+  "ValidityEndDate": "2012-11-18",
+  "ValidityStartDate": "2017-07-11",
+  "IsStandardRelationship": true,
+  "RelationshipCategory": "800450",
+  "to_ContactRelationship": {
+    "RelationshipNumber": "Dept-8888267",
+    "BusinessPartnerCompany": "pt-8888267",
+    "BusinessPartnerPerson": "pt-8888267",
+    "ValidityEndDate": "2010-12-06"
+  }
+}
+
+
+### A_BusinessPartnerContact
+# @name A_BusinessPartnerContact_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerContact(RelationshipNumber='act-20800450',BusinessPartnerCompany='t-20800450',BusinessPartnerPerson='t-20800450',ValidityEndDate=2012-11-18)
+Content-Type: application/json
+
+
+### A_BusinessPartnerIsBank
+# @name A_BusinessPartnerIsBank_GET
+GET {{server}}/partners/A_BusinessPartnerIsBank
+
+
+
+### A_BusinessPartnerIsBank
+# @name A_BusinessPartnerIsBank_POST
+POST {{server}}/partners/A_BusinessPartnerIsBank
+Content-Type: application/json
+
+{
+  "BusinessPartner": "k-10770716",
+  "BankKey": "ankKey-10770716",
+  "BankCountry": "716",
+  "BPMinimumReserve": "6"
+}
+
+
+### A_BusinessPartnerIsBank
+# @name A_BusinessPartnerIsBank_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerIsBank/k-10770716
+Content-Type: application/json
+
+{
+  "BusinessPartner": "k-10770716",
+  "BankKey": "ankKey-10770716",
+  "BankCountry": "716",
+  "BPMinimumReserve": "6"
+}
+
+
+### A_BusinessPartnerIsBank
+# @name A_BusinessPartnerIsBank_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerIsBank/k-10770716
+Content-Type: application/json
+
+
+### A_BusinessPartnerRating
+# @name A_BusinessPartnerRating_GET
+GET {{server}}/partners/A_BusinessPartnerRating
+
+
+
+### A_BusinessPartnerRating
+# @name A_BusinessPartnerRating_POST
+POST {{server}}/partners/A_BusinessPartnerRating
+Content-Type: application/json
+
+{
+  "BusinessPartner": "g-26731608",
+  "BusinessPartnerRatingProcedure": "g-26731608",
+  "BPRatingValidityEndDate": "2014-10-09",
+  "BusinessPartnerRatingGrade": "e-26731608",
+  "BusinessPartnerRatingTrend": "08",
+  "BPRatingValidityStartDate": "2003-11-29",
+  "BPRatingCreationDate": "2000-10-28",
+  "BusinessPartnerRatingComment": "BusinessPartnerRatingComment-26731608",
+  "BusinessPartnerRatingIsAllowed": true,
+  "BPRatingIsValidOnKeyDate": true,
+  "BusinessPartnerRatingKeyDate": "2006-03-12",
+  "BusinessPartnerRatingIsExpired": true,
+  "BPRatingLongComment": "BPRatingLongComment-26731608"
+}
+
+
+### A_BusinessPartnerRating
+# @name A_BusinessPartnerRating_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerRating(BusinessPartner='g-26731608',BusinessPartnerRatingProcedure='g-26731608',BPRatingValidityEndDate=2014-10-09)
+Content-Type: application/json
+
+{
+  "BusinessPartner": "g-26731608",
+  "BusinessPartnerRatingProcedure": "g-26731608",
+  "BPRatingValidityEndDate": "2014-10-09",
+  "BusinessPartnerRatingGrade": "e-26731608",
+  "BusinessPartnerRatingTrend": "08",
+  "BPRatingValidityStartDate": "2003-11-29",
+  "BPRatingCreationDate": "2000-10-28",
+  "BusinessPartnerRatingComment": "BusinessPartnerRatingComment-26731608",
+  "BusinessPartnerRatingIsAllowed": true,
+  "BPRatingIsValidOnKeyDate": true,
+  "BusinessPartnerRatingKeyDate": "2006-03-12",
+  "BusinessPartnerRatingIsExpired": true,
+  "BPRatingLongComment": "BPRatingLongComment-26731608"
+}
+
+
+### A_BusinessPartnerRating
+# @name A_BusinessPartnerRating_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerRating(BusinessPartner='g-26731608',BusinessPartnerRatingProcedure='g-26731608',BPRatingValidityEndDate=2014-10-09)
+Content-Type: application/json
+
+
+### A_BusinessPartnerRole
+# @name A_BusinessPartnerRole_GET
+GET {{server}}/partners/A_BusinessPartnerRole
+
+
+
+### A_BusinessPartnerRole
+# @name A_BusinessPartnerRole_POST
+POST {{server}}/partners/A_BusinessPartnerRole
+Content-Type: application/json
+
+{
+  "BusinessPartner": "e-13438719",
+  "BusinessPartnerRole": "438719",
+  "ValidFrom": "2023-11-11T00:00:00.000Z",
+  "ValidTo": "2001-10-06T00:00:00.000Z",
+  "AuthorizationGroup": "8719"
+}
+
+
+### A_BusinessPartnerRole
+# @name A_BusinessPartnerRole_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerRole(BusinessPartner='e-13438719',BusinessPartnerRole='438719')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "e-13438719",
+  "BusinessPartnerRole": "438719",
+  "ValidFrom": "2023-11-11T00:00:00.000Z",
+  "ValidTo": "2001-10-06T00:00:00.000Z",
+  "AuthorizationGroup": "8719"
+}
+
+
+### A_BusinessPartnerRole
+# @name A_BusinessPartnerRole_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerRole(BusinessPartner='e-13438719',BusinessPartnerRole='438719')
+Content-Type: application/json
+
+
+### A_BusinessPartnerTaxNumber
+# @name A_BusinessPartnerTaxNumber_GET
+GET {{server}}/partners/A_BusinessPartnerTaxNumber
+
+
+
+### A_BusinessPartnerTaxNumber
+# @name A_BusinessPartnerTaxNumber_POST
+POST {{server}}/partners/A_BusinessPartnerTaxNumber
+Content-Type: application/json
+
+{
+  "BusinessPartner": "er-4530999",
+  "BPTaxType": "0999",
+  "BPTaxNumber": "BPTaxNumber-4530999",
+  "BPTaxLongNumber": "BPTaxLongNumber-4530999",
+  "AuthorizationGroup": "0999"
+}
+
+
+### A_BusinessPartnerTaxNumber
+# @name A_BusinessPartnerTaxNumber_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerTaxNumber(BusinessPartner='er-4530999',BPTaxType='0999')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "er-4530999",
+  "BPTaxType": "0999",
+  "BPTaxNumber": "BPTaxNumber-4530999",
+  "BPTaxLongNumber": "BPTaxLongNumber-4530999",
+  "AuthorizationGroup": "0999"
+}
+
+
+### A_BusinessPartnerTaxNumber
+# @name A_BusinessPartnerTaxNumber_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerTaxNumber(BusinessPartner='er-4530999',BPTaxType='0999')
+Content-Type: application/json
+
+
+### A_BusPartAddrDepdntTaxNmbr
+# @name A_BusPartAddrDepdntTaxNmbr_GET
+GET {{server}}/partners/A_BusPartAddrDepdntTaxNmbr
+
+
+
+### A_BusPartAddrDepdntTaxNmbr
+# @name A_BusPartAddrDepdntTaxNmbr_POST
+POST {{server}}/partners/A_BusPartAddrDepdntTaxNmbr
+Content-Type: application/json
+
+{
+  "BusinessPartner": "br-8427285",
+  "AddressID": "br-8427285",
+  "BPTaxType": "7285",
+  "BPTaxNumber": "BPTaxNumber-8427285",
+  "BPTaxLongNumber": "BPTaxLongNumber-8427285",
+  "AuthorizationGroup": "7285"
+}
+
+
+### A_BusPartAddrDepdntTaxNmbr
+# @name A_BusPartAddrDepdntTaxNmbr_PATCH
+PATCH {{server}}/partners/A_BusPartAddrDepdntTaxNmbr(BusinessPartner='br-8427285',AddressID='br-8427285',BPTaxType='7285')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "br-8427285",
+  "AddressID": "br-8427285",
+  "BPTaxType": "7285",
+  "BPTaxNumber": "BPTaxNumber-8427285",
+  "BPTaxLongNumber": "BPTaxLongNumber-8427285",
+  "AuthorizationGroup": "7285"
+}
+
+
+### A_BusPartAddrDepdntTaxNmbr
+# @name A_BusPartAddrDepdntTaxNmbr_DELETE
+DELETE {{server}}/partners/A_BusPartAddrDepdntTaxNmbr(BusinessPartner='br-8427285',AddressID='br-8427285',BPTaxType='7285')
+Content-Type: application/json
+
+
+### A_Customer
+# @name A_Customer_GET
+GET {{server}}/partners/A_Customer
+
+
+
+### A_Customer
+# @name A_Customer_POST
+POST {{server}}/partners/A_Customer
+Content-Type: application/json
+
+{
+  "Customer": "r-27607584",
+  "AuthorizationGroup": "7584",
+  "BillingIsBlockedForCustomer": "84",
+  "CreatedByUser": "ser-27607584",
+  "CreationDate": "2018-07-07",
+  "CustomerAccountGroup": "7584",
+  "CustomerClassification": "84",
+  "CustomerFullName": "CustomerFullName-27607584",
+  "BPCustomerFullName": "BPCustomerFullName-27607584",
+  "CustomerName": "CustomerName-27607584",
+  "BPCustomerName": "BPCustomerName-27607584",
+  "DeliveryIsBlocked": "84",
+  "FreeDefinedAttribute01": "84",
+  "FreeDefinedAttribute02": "84",
+  "FreeDefinedAttribute03": "84",
+  "FreeDefinedAttribute04": "84",
+  "FreeDefinedAttribute05": "84",
+  "FreeDefinedAttribute06": "584",
+  "FreeDefinedAttribute07": "584",
+  "FreeDefinedAttribute08": "584",
+  "FreeDefinedAttribute09": "584",
+  "FreeDefinedAttribute10": "584",
+  "NFPartnerIsNaturalPerson": "4",
+  "OrderIsBlockedForCustomer": "84",
+  "PostingIsBlocked": true,
+  "Supplier": "r-27607584",
+  "CustomerCorporateGroup": "p-27607584",
+  "FiscalAddress": "s-27607584",
+  "Industry": "7584",
+  "IndustryCode1": "1-27607584",
+  "IndustryCode2": "2-27607584",
+  "IndustryCode3": "3-27607584",
+  "IndustryCode4": "4-27607584",
+  "IndustryCode5": "5-27607584",
+  "InternationalLocationNumber1": "7607584",
+  "InternationalLocationNumber2": "07584",
+  "InternationalLocationNumber3": "4",
+  "NielsenRegion": "84",
+  "PaymentReason": "7584",
+  "ResponsibleType": "84",
+  "TaxNumber1": "Number1-27607584",
+  "TaxNumber2": "r2-27607584",
+  "TaxNumber3": "axNumber3-27607584",
+  "TaxNumber4": "axNumber4-27607584",
+  "TaxNumber5": "TaxNumber5-27607584",
+  "TaxNumberType": "84",
+  "VATRegistration": "egistration-27607584",
+  "DeletionIndicator": true,
+  "ExpressTrainStationName": "TrainStationName-27607584",
+  "TrainStationName": "TrainStationName-27607584",
+  "CityCode": "7584",
+  "County": "584",
+  "BR_ICMSTaxPayerType": "84"
+}
+
+
+### A_Customer
+# @name A_Customer_PATCH
+PATCH {{server}}/partners/A_Customer/r-27607584
+Content-Type: application/json
+
+{
+  "Customer": "r-27607584",
+  "AuthorizationGroup": "7584",
+  "BillingIsBlockedForCustomer": "84",
+  "CreatedByUser": "ser-27607584",
+  "CreationDate": "2018-07-07",
+  "CustomerAccountGroup": "7584",
+  "CustomerClassification": "84",
+  "CustomerFullName": "CustomerFullName-27607584",
+  "BPCustomerFullName": "BPCustomerFullName-27607584",
+  "CustomerName": "CustomerName-27607584",
+  "BPCustomerName": "BPCustomerName-27607584",
+  "DeliveryIsBlocked": "84",
+  "FreeDefinedAttribute01": "84",
+  "FreeDefinedAttribute02": "84",
+  "FreeDefinedAttribute03": "84",
+  "FreeDefinedAttribute04": "84",
+  "FreeDefinedAttribute05": "84",
+  "FreeDefinedAttribute06": "584",
+  "FreeDefinedAttribute07": "584",
+  "FreeDefinedAttribute08": "584",
+  "FreeDefinedAttribute09": "584",
+  "FreeDefinedAttribute10": "584",
+  "NFPartnerIsNaturalPerson": "4",
+  "OrderIsBlockedForCustomer": "84",
+  "PostingIsBlocked": true,
+  "Supplier": "r-27607584",
+  "CustomerCorporateGroup": "p-27607584",
+  "FiscalAddress": "s-27607584",
+  "Industry": "7584",
+  "IndustryCode1": "1-27607584",
+  "IndustryCode2": "2-27607584",
+  "IndustryCode3": "3-27607584",
+  "IndustryCode4": "4-27607584",
+  "IndustryCode5": "5-27607584",
+  "InternationalLocationNumber1": "7607584",
+  "InternationalLocationNumber2": "07584",
+  "InternationalLocationNumber3": "4",
+  "NielsenRegion": "84",
+  "PaymentReason": "7584",
+  "ResponsibleType": "84",
+  "TaxNumber1": "Number1-27607584",
+  "TaxNumber2": "r2-27607584",
+  "TaxNumber3": "axNumber3-27607584",
+  "TaxNumber4": "axNumber4-27607584",
+  "TaxNumber5": "TaxNumber5-27607584",
+  "TaxNumberType": "84",
+  "VATRegistration": "egistration-27607584",
+  "DeletionIndicator": true,
+  "ExpressTrainStationName": "TrainStationName-27607584",
+  "TrainStationName": "TrainStationName-27607584",
+  "CityCode": "7584",
+  "County": "584",
+  "BR_ICMSTaxPayerType": "84"
+}
+
+
+### A_Customer
+# @name A_Customer_DELETE
+DELETE {{server}}/partners/A_Customer/r-27607584
+Content-Type: application/json
+
+
+### A_CustAddrDepdntExtIdentifier
+# @name A_CustAddrDepdntExtIdentifier_GET
+GET {{server}}/partners/A_CustAddrDepdntExtIdentifier
+
+
+
+### A_CustAddrDepdntExtIdentifier
+# @name A_CustAddrDepdntExtIdentifier_POST
+POST {{server}}/partners/A_CustAddrDepdntExtIdentifier
+Content-Type: application/json
+
+{
+  "Customer": "r-27753619",
+  "AddressID": "r-27753619",
+  "CustomerExternalRefID": "fID-27753619"
+}
+
+
+### A_CustAddrDepdntExtIdentifier
+# @name A_CustAddrDepdntExtIdentifier_PATCH
+PATCH {{server}}/partners/A_CustAddrDepdntExtIdentifier(Customer='r-27753619',AddressID='r-27753619')
+Content-Type: application/json
+
+{
+  "Customer": "r-27753619",
+  "AddressID": "r-27753619",
+  "CustomerExternalRefID": "fID-27753619"
+}
+
+
+### A_CustAddrDepdntExtIdentifier
+# @name A_CustAddrDepdntExtIdentifier_DELETE
+DELETE {{server}}/partners/A_CustAddrDepdntExtIdentifier(Customer='r-27753619',AddressID='r-27753619')
+Content-Type: application/json
+
+
+### A_CustAddrDepdntInformation
+# @name A_CustAddrDepdntInformation_GET
+GET {{server}}/partners/A_CustAddrDepdntInformation
+
+
+
+### A_CustAddrDepdntInformation
+# @name A_CustAddrDepdntInformation_POST
+POST {{server}}/partners/A_CustAddrDepdntInformation
+Content-Type: application/json
+
+{
+  "Customer": "n-27704287",
+  "AddressID": "n-27704287",
+  "ExpressTrainStationName": "TrainStationName-27704287",
+  "TrainStationName": "TrainStationName-27704287",
+  "CityCode": "4287",
+  "County": "287"
+}
+
+
+### A_CustAddrDepdntInformation
+# @name A_CustAddrDepdntInformation_PATCH
+PATCH {{server}}/partners/A_CustAddrDepdntInformation(Customer='n-27704287',AddressID='n-27704287')
+Content-Type: application/json
+
+{
+  "Customer": "n-27704287",
+  "AddressID": "n-27704287",
+  "ExpressTrainStationName": "TrainStationName-27704287",
+  "TrainStationName": "TrainStationName-27704287",
+  "CityCode": "4287",
+  "County": "287"
+}
+
+
+### A_CustAddrDepdntInformation
+# @name A_CustAddrDepdntInformation_DELETE
+DELETE {{server}}/partners/A_CustAddrDepdntInformation(Customer='n-27704287',AddressID='n-27704287')
+Content-Type: application/json
+
+
+### A_CustomerCompany
+# @name A_CustomerCompany_GET
+GET {{server}}/partners/A_CustomerCompany
+
+
+
+### A_CustomerCompany
+# @name A_CustomerCompany_POST
+POST {{server}}/partners/A_CustomerCompany
+Content-Type: application/json
+
+{
+  "Customer": "y-23345222",
+  "CompanyCode": "5222",
+  "APARToleranceGroup": "5222",
+  "AccountByCustomer": "mer-23345222",
+  "AccountingClerk": "22",
+  "AccountingClerkFaxNumber": "countingClerkFaxNumber-23345222",
+  "AccountingClerkInternetAddress": "AccountingClerkInternetAddress-23345222",
+  "AccountingClerkPhoneNumber": "ntingClerkPhoneNumber-23345222",
+  "AlternativePayerAccount": "t-23345222",
+  "AuthorizationGroup": "5222",
+  "CollectiveInvoiceVariant": "2",
+  "CustomerAccountNote": "CustomerAccountNote-23345222",
+  "CustomerHeadOffice": "e-23345222",
+  "CustomerSupplierClearingIsUsed": true,
+  "HouseBank": "45222",
+  "InterestCalculationCode": "22",
+  "InterestCalculationDate": "2015-11-04",
+  "IntrstCalcFrequencyInMonths": "22",
+  "IsToBeLocallyProcessed": true,
+  "ItemIsToBePaidSeparately": true,
+  "LayoutSortingRule": "222",
+  "PaymentBlockingReason": "2",
+  "PaymentMethodsList": "t-23345222",
+  "PaymentReason": "5222",
+  "PaymentTerms": "5222",
+  "PaytAdviceIsSentbyEDI": true,
+  "PhysicalInventoryBlockInd": true,
+  "ReconciliationAccount": "t-23345222",
+  "RecordPaymentHistoryIndicator": true,
+  "UserAtCustomer": "stomer-23345222",
+  "DeletionIndicator": true,
+  "CashPlanningGroup": "p-23345222",
+  "KnownOrNegotiatedLeave": "5222",
+  "ValueAdjustmentKey": "22",
+  "CustomerAccountGroup": "5222"
+}
+
+
+### A_CustomerCompany
+# @name A_CustomerCompany_PATCH
+PATCH {{server}}/partners/A_CustomerCompany(Customer='y-23345222',CompanyCode='5222')
+Content-Type: application/json
+
+{
+  "Customer": "y-23345222",
+  "CompanyCode": "5222",
+  "APARToleranceGroup": "5222",
+  "AccountByCustomer": "mer-23345222",
+  "AccountingClerk": "22",
+  "AccountingClerkFaxNumber": "countingClerkFaxNumber-23345222",
+  "AccountingClerkInternetAddress": "AccountingClerkInternetAddress-23345222",
+  "AccountingClerkPhoneNumber": "ntingClerkPhoneNumber-23345222",
+  "AlternativePayerAccount": "t-23345222",
+  "AuthorizationGroup": "5222",
+  "CollectiveInvoiceVariant": "2",
+  "CustomerAccountNote": "CustomerAccountNote-23345222",
+  "CustomerHeadOffice": "e-23345222",
+  "CustomerSupplierClearingIsUsed": true,
+  "HouseBank": "45222",
+  "InterestCalculationCode": "22",
+  "InterestCalculationDate": "2015-11-04",
+  "IntrstCalcFrequencyInMonths": "22",
+  "IsToBeLocallyProcessed": true,
+  "ItemIsToBePaidSeparately": true,
+  "LayoutSortingRule": "222",
+  "PaymentBlockingReason": "2",
+  "PaymentMethodsList": "t-23345222",
+  "PaymentReason": "5222",
+  "PaymentTerms": "5222",
+  "PaytAdviceIsSentbyEDI": true,
+  "PhysicalInventoryBlockInd": true,
+  "ReconciliationAccount": "t-23345222",
+  "RecordPaymentHistoryIndicator": true,
+  "UserAtCustomer": "stomer-23345222",
+  "DeletionIndicator": true,
+  "CashPlanningGroup": "p-23345222",
+  "KnownOrNegotiatedLeave": "5222",
+  "ValueAdjustmentKey": "22",
+  "CustomerAccountGroup": "5222"
+}
+
+
+### A_CustomerCompany
+# @name A_CustomerCompany_DELETE
+DELETE {{server}}/partners/A_CustomerCompany(Customer='y-23345222',CompanyCode='5222')
+Content-Type: application/json
+
+
+### A_CustomerCompanyText
+# @name A_CustomerCompanyText_GET
+GET {{server}}/partners/A_CustomerCompanyText
+
+
+
+### A_CustomerCompanyText
+# @name A_CustomerCompanyText_POST
+POST {{server}}/partners/A_CustomerCompanyText
+Content-Type: application/json
+
+{
+  "Customer": "xt-4550054",
+  "CompanyCode": "0054",
+  "Language": "54",
+  "LongTextID": "0054",
+  "LongText": "LongText-4550054"
+}
+
+
+### A_CustomerCompanyText
+# @name A_CustomerCompanyText_PATCH
+PATCH {{server}}/partners/A_CustomerCompanyText(Customer='xt-4550054',CompanyCode='0054',Language='54',LongTextID='0054')
+Content-Type: application/json
+
+{
+  "Customer": "xt-4550054",
+  "CompanyCode": "0054",
+  "Language": "54",
+  "LongTextID": "0054",
+  "LongText": "LongText-4550054"
+}
+
+
+### A_CustomerCompanyText
+# @name A_CustomerCompanyText_DELETE
+DELETE {{server}}/partners/A_CustomerCompanyText(Customer='xt-4550054',CompanyCode='0054',Language='54',LongTextID='0054')
+Content-Type: application/json
+
+
+### A_CustomerDunning
+# @name A_CustomerDunning_GET
+GET {{server}}/partners/A_CustomerDunning
+
+
+
+### A_CustomerDunning
+# @name A_CustomerDunning_POST
+POST {{server}}/partners/A_CustomerDunning
+Content-Type: application/json
+
+{
+  "Customer": "g-29897215",
+  "CompanyCode": "7215",
+  "DunningArea": "15",
+  "DunningBlock": "5",
+  "DunningLevel": "5",
+  "DunningProcedure": "7215",
+  "DunningRecipient": "t-29897215",
+  "LastDunnedOn": "2008-10-12",
+  "LegDunningProcedureOn": "2015-09-23",
+  "DunningClerk": "15",
+  "AuthorizationGroup": "7215",
+  "CustomerAccountGroup": "7215"
+}
+
+
+### A_CustomerDunning
+# @name A_CustomerDunning_PATCH
+PATCH {{server}}/partners/A_CustomerDunning(Customer='g-29897215',CompanyCode='7215',DunningArea='15')
+Content-Type: application/json
+
+{
+  "Customer": "g-29897215",
+  "CompanyCode": "7215",
+  "DunningArea": "15",
+  "DunningBlock": "5",
+  "DunningLevel": "5",
+  "DunningProcedure": "7215",
+  "DunningRecipient": "t-29897215",
+  "LastDunnedOn": "2008-10-12",
+  "LegDunningProcedureOn": "2015-09-23",
+  "DunningClerk": "15",
+  "AuthorizationGroup": "7215",
+  "CustomerAccountGroup": "7215"
+}
+
+
+### A_CustomerDunning
+# @name A_CustomerDunning_DELETE
+DELETE {{server}}/partners/A_CustomerDunning(Customer='g-29897215',CompanyCode='7215',DunningArea='15')
+Content-Type: application/json
+
+
+### A_CustomerWithHoldingTax
+# @name A_CustomerWithHoldingTax_GET
+GET {{server}}/partners/A_CustomerWithHoldingTax
+
+
+
+### A_CustomerWithHoldingTax
+# @name A_CustomerWithHoldingTax_POST
+POST {{server}}/partners/A_CustomerWithHoldingTax
+Content-Type: application/json
+
+{
+  "Customer": "x-25541764",
+  "CompanyCode": "1764",
+  "WithholdingTaxType": "64",
+  "WithholdingTaxCode": "64",
+  "WithholdingTaxAgent": true,
+  "ObligationDateBegin": "2009-03-04",
+  "ObligationDateEnd": "2018-05-08",
+  "WithholdingTaxNumber": "xNumber-25541764",
+  "WithholdingTaxCertificate": "ngTaxCertificate-25541764",
+  "WithholdingTaxExmptPercent": 13.16,
+  "ExemptionDateBegin": "2019-03-07",
+  "ExemptionDateEnd": "2017-12-22",
+  "ExemptionReason": "64",
+  "RecipientType": "64",
+  "AuthorizationGroup": "1764"
+}
+
+
+### A_CustomerWithHoldingTax
+# @name A_CustomerWithHoldingTax_PATCH
+PATCH {{server}}/partners/A_CustomerWithHoldingTax(Customer='x-25541764',CompanyCode='1764',WithholdingTaxType='64')
+Content-Type: application/json
+
+{
+  "Customer": "x-25541764",
+  "CompanyCode": "1764",
+  "WithholdingTaxType": "64",
+  "WithholdingTaxCode": "64",
+  "WithholdingTaxAgent": true,
+  "ObligationDateBegin": "2009-03-04",
+  "ObligationDateEnd": "2018-05-08",
+  "WithholdingTaxNumber": "xNumber-25541764",
+  "WithholdingTaxCertificate": "ngTaxCertificate-25541764",
+  "WithholdingTaxExmptPercent": 13.16,
+  "ExemptionDateBegin": "2019-03-07",
+  "ExemptionDateEnd": "2017-12-22",
+  "ExemptionReason": "64",
+  "RecipientType": "64",
+  "AuthorizationGroup": "1764"
+}
+
+
+### A_CustomerWithHoldingTax
+# @name A_CustomerWithHoldingTax_DELETE
+DELETE {{server}}/partners/A_CustomerWithHoldingTax(Customer='x-25541764',CompanyCode='1764',WithholdingTaxType='64')
+Content-Type: application/json
+
+
+### A_CustomerSalesArea
+# @name A_CustomerSalesArea_GET
+GET {{server}}/partners/A_CustomerSalesArea
+
+
+
+### A_CustomerSalesArea
+# @name A_CustomerSalesArea_POST
+POST {{server}}/partners/A_CustomerSalesArea
+Content-Type: application/json
+
+{
+  "Customer": "a-25060516",
+  "SalesOrganization": "0516",
+  "DistributionChannel": "16",
+  "Division": "16",
+  "AccountByCustomer": "mer-25060516",
+  "AuthorizationGroup": "0516",
+  "BillingIsBlockedForCustomer": "16",
+  "CompleteDeliveryIsDefined": true,
+  "CreditControlArea": "0516",
+  "Currency": "60516",
+  "CustIsRlvtForSettlmtMgmt": true,
+  "CustomerABCClassification": "16",
+  "CustomerAccountAssignmentGroup": "16",
+  "CustomerGroup": "16",
+  "CustomerIsRebateRelevant": true,
+  "CustomerPaymentTerms": "0516",
+  "CustomerPriceGroup": "16",
+  "CustomerPricingProcedure": "16",
+  "CustomerStatisticsGroup": "6",
+  "CustProdProposalProcedure": "16",
+  "DeliveryIsBlockedForCustomer": "16",
+  "DeliveryPriority": "16",
+  "IncotermsClassification": "516",
+  "IncotermsLocation2": "IncotermsLocation2-25060516",
+  "IncotermsVersion": "0516",
+  "IncotermsLocation1": "IncotermsLocation1-25060516",
+  "IncotermsSupChnLoc1AddlUUID": "25060516-b8a3-4248-a105-9e7a8879c29e",
+  "IncotermsSupChnLoc2AddlUUID": "25060516-4c21-4a16-bb83-9f867c7eed5f",
+  "IncotermsSupChnDvtgLocAddlUUID": "25060516-7f5c-45cb-952f-d300a29de500",
+  "DeletionIndicator": true,
+  "IncotermsTransferLocation": "rmsTransferLocation-25060516",
+  "InspSbstHasNoTimeOrQuantity": true,
+  "InvoiceDate": "16",
+  "ItemOrderProbabilityInPercent": "516",
+  "ManualInvoiceMaintIsRelevant": true,
+  "MaxNmbrOfPartialDelivery": 3,
+  "OrderCombinationIsAllowed": true,
+  "OrderIsBlockedForCustomer": "16",
+  "OverdelivTolrtdLmtRatioInPct": 45.3,
+  "PartialDeliveryIsAllowed": "6",
+  "PriceListType": "16",
+  "ProductUnitGroup": "0516",
+  "ProofOfDeliveryTimeValue": 4878.28,
+  "SalesGroup": "516",
+  "SalesItemProposal": "l-25060516",
+  "SalesOffice": "0516",
+  "ShippingCondition": "16",
+  "SlsDocIsRlvtForProofOfDeliv": true,
+  "SlsUnlmtdOvrdelivIsAllwd": true,
+  "SupplyingPlant": "0516",
+  "SalesDistrict": "060516",
+  "UnderdelivTolrtdLmtRatioInPct": 27.2,
+  "InvoiceListSchedule": "16",
+  "ExchangeRateType": "0516",
+  "AdditionalCustomerGroup1": "516",
+  "AdditionalCustomerGroup2": "516",
+  "AdditionalCustomerGroup3": "516",
+  "AdditionalCustomerGroup4": "516",
+  "AdditionalCustomerGroup5": "516",
+  "PaymentGuaranteeProcedure": "0516",
+  "CustomerAccountGroup": "0516"
+}
+
+
+### A_CustomerSalesArea
+# @name A_CustomerSalesArea_PATCH
+PATCH {{server}}/partners/A_CustomerSalesArea(Customer='a-25060516',SalesOrganization='0516',DistributionChannel='16',Division='16')
+Content-Type: application/json
+
+{
+  "Customer": "a-25060516",
+  "SalesOrganization": "0516",
+  "DistributionChannel": "16",
+  "Division": "16",
+  "AccountByCustomer": "mer-25060516",
+  "AuthorizationGroup": "0516",
+  "BillingIsBlockedForCustomer": "16",
+  "CompleteDeliveryIsDefined": true,
+  "CreditControlArea": "0516",
+  "Currency": "60516",
+  "CustIsRlvtForSettlmtMgmt": true,
+  "CustomerABCClassification": "16",
+  "CustomerAccountAssignmentGroup": "16",
+  "CustomerGroup": "16",
+  "CustomerIsRebateRelevant": true,
+  "CustomerPaymentTerms": "0516",
+  "CustomerPriceGroup": "16",
+  "CustomerPricingProcedure": "16",
+  "CustomerStatisticsGroup": "6",
+  "CustProdProposalProcedure": "16",
+  "DeliveryIsBlockedForCustomer": "16",
+  "DeliveryPriority": "16",
+  "IncotermsClassification": "516",
+  "IncotermsLocation2": "IncotermsLocation2-25060516",
+  "IncotermsVersion": "0516",
+  "IncotermsLocation1": "IncotermsLocation1-25060516",
+  "IncotermsSupChnLoc1AddlUUID": "25060516-b8a3-4248-a105-9e7a8879c29e",
+  "IncotermsSupChnLoc2AddlUUID": "25060516-4c21-4a16-bb83-9f867c7eed5f",
+  "IncotermsSupChnDvtgLocAddlUUID": "25060516-7f5c-45cb-952f-d300a29de500",
+  "DeletionIndicator": true,
+  "IncotermsTransferLocation": "rmsTransferLocation-25060516",
+  "InspSbstHasNoTimeOrQuantity": true,
+  "InvoiceDate": "16",
+  "ItemOrderProbabilityInPercent": "516",
+  "ManualInvoiceMaintIsRelevant": true,
+  "MaxNmbrOfPartialDelivery": 3,
+  "OrderCombinationIsAllowed": true,
+  "OrderIsBlockedForCustomer": "16",
+  "OverdelivTolrtdLmtRatioInPct": 45.3,
+  "PartialDeliveryIsAllowed": "6",
+  "PriceListType": "16",
+  "ProductUnitGroup": "0516",
+  "ProofOfDeliveryTimeValue": 4878.28,
+  "SalesGroup": "516",
+  "SalesItemProposal": "l-25060516",
+  "SalesOffice": "0516",
+  "ShippingCondition": "16",
+  "SlsDocIsRlvtForProofOfDeliv": true,
+  "SlsUnlmtdOvrdelivIsAllwd": true,
+  "SupplyingPlant": "0516",
+  "SalesDistrict": "060516",
+  "UnderdelivTolrtdLmtRatioInPct": 27.2,
+  "InvoiceListSchedule": "16",
+  "ExchangeRateType": "0516",
+  "AdditionalCustomerGroup1": "516",
+  "AdditionalCustomerGroup2": "516",
+  "AdditionalCustomerGroup3": "516",
+  "AdditionalCustomerGroup4": "516",
+  "AdditionalCustomerGroup5": "516",
+  "PaymentGuaranteeProcedure": "0516",
+  "CustomerAccountGroup": "0516"
+}
+
+
+### A_CustomerSalesArea
+# @name A_CustomerSalesArea_DELETE
+DELETE {{server}}/partners/A_CustomerSalesArea(Customer='a-25060516',SalesOrganization='0516',DistributionChannel='16',Division='16')
+Content-Type: application/json
+
+
+### A_CustSalesPartnerFunc
+# @name A_CustSalesPartnerFunc_GET
+GET {{server}}/partners/A_CustSalesPartnerFunc
+
+
+
+### A_CustSalesPartnerFunc
+# @name A_CustSalesPartnerFunc_POST
+POST {{server}}/partners/A_CustSalesPartnerFunc
+Content-Type: application/json
+
+{
+  "Customer": "nc-3410493",
+  "SalesOrganization": "0493",
+  "DistributionChannel": "93",
+  "Division": "93",
+  "PartnerCounter": "493",
+  "PartnerFunction": "93",
+  "BPCustomerNumber": "er-3410493",
+  "CustomerPartnerDescription": "omerPartnerDescription-3410493",
+  "DefaultPartner": false,
+  "Supplier": "er-3410493",
+  "PersonnelNumber": "-3410493",
+  "ContactPerson": "on-3410493",
+  "AddressID": "ID-3410493",
+  "AuthorizationGroup": "0493"
+}
+
+
+### A_CustSalesPartnerFunc
+# @name A_CustSalesPartnerFunc_PATCH
+PATCH {{server}}/partners/A_CustSalesPartnerFunc(Customer='nc-3410493',SalesOrganization='0493',DistributionChannel='93',Division='93',PartnerCounter='493',PartnerFunction='93')
+Content-Type: application/json
+
+{
+  "Customer": "nc-3410493",
+  "SalesOrganization": "0493",
+  "DistributionChannel": "93",
+  "Division": "93",
+  "PartnerCounter": "493",
+  "PartnerFunction": "93",
+  "BPCustomerNumber": "er-3410493",
+  "CustomerPartnerDescription": "omerPartnerDescription-3410493",
+  "DefaultPartner": false,
+  "Supplier": "er-3410493",
+  "PersonnelNumber": "-3410493",
+  "ContactPerson": "on-3410493",
+  "AddressID": "ID-3410493",
+  "AuthorizationGroup": "0493"
+}
+
+
+### A_CustSalesPartnerFunc
+# @name A_CustSalesPartnerFunc_DELETE
+DELETE {{server}}/partners/A_CustSalesPartnerFunc(Customer='nc-3410493',SalesOrganization='0493',DistributionChannel='93',Division='93',PartnerCounter='493',PartnerFunction='93')
+Content-Type: application/json
+
+
+### A_CustomerSalesAreaTax
+# @name A_CustomerSalesAreaTax_GET
+GET {{server}}/partners/A_CustomerSalesAreaTax
+
+
+
+### A_CustomerSalesAreaTax
+# @name A_CustomerSalesAreaTax_POST
+POST {{server}}/partners/A_CustomerSalesAreaTax
+Content-Type: application/json
+
+{
+  "Customer": "x-14006399",
+  "SalesOrganization": "6399",
+  "DistributionChannel": "99",
+  "Division": "99",
+  "DepartureCountry": "399",
+  "CustomerTaxCategory": "6399",
+  "CustomerTaxClassification": "9"
+}
+
+
+### A_CustomerSalesAreaTax
+# @name A_CustomerSalesAreaTax_PATCH
+PATCH {{server}}/partners/A_CustomerSalesAreaTax(Customer='x-14006399',SalesOrganization='6399',DistributionChannel='99',Division='99',DepartureCountry='399',CustomerTaxCategory='6399')
+Content-Type: application/json
+
+{
+  "Customer": "x-14006399",
+  "SalesOrganization": "6399",
+  "DistributionChannel": "99",
+  "Division": "99",
+  "DepartureCountry": "399",
+  "CustomerTaxCategory": "6399",
+  "CustomerTaxClassification": "9"
+}
+
+
+### A_CustomerSalesAreaTax
+# @name A_CustomerSalesAreaTax_DELETE
+DELETE {{server}}/partners/A_CustomerSalesAreaTax(Customer='x-14006399',SalesOrganization='6399',DistributionChannel='99',Division='99',DepartureCountry='399',CustomerTaxCategory='6399')
+Content-Type: application/json
+
+
+### A_CustSlsAreaAddrDepdntTaxInfo
+# @name A_CustSlsAreaAddrDepdntTaxInfo_GET
+GET {{server}}/partners/A_CustSlsAreaAddrDepdntTaxInfo
+
+
+
+### A_CustSlsAreaAddrDepdntTaxInfo
+# @name A_CustSlsAreaAddrDepdntTaxInfo_POST
+POST {{server}}/partners/A_CustSlsAreaAddrDepdntTaxInfo
+Content-Type: application/json
+
+{
+  "Customer": "fo-2802501",
+  "SalesOrganization": "2501",
+  "DistributionChannel": "01",
+  "Division": "01",
+  "AddressID": "fo-2802501",
+  "DepartureCountry": "501",
+  "CustomerTaxCategory": "2501",
+  "CustomerTaxClassification": "1"
+}
+
+
+### A_CustSlsAreaAddrDepdntTaxInfo
+# @name A_CustSlsAreaAddrDepdntTaxInfo_PATCH
+PATCH {{server}}/partners/A_CustSlsAreaAddrDepdntTaxInfo(Customer='fo-2802501',SalesOrganization='2501',DistributionChannel='01',Division='01',AddressID='fo-2802501',DepartureCountry='501',CustomerTaxCategory='2501')
+Content-Type: application/json
+
+{
+  "Customer": "fo-2802501",
+  "SalesOrganization": "2501",
+  "DistributionChannel": "01",
+  "Division": "01",
+  "AddressID": "fo-2802501",
+  "DepartureCountry": "501",
+  "CustomerTaxCategory": "2501",
+  "CustomerTaxClassification": "1"
+}
+
+
+### A_CustSlsAreaAddrDepdntTaxInfo
+# @name A_CustSlsAreaAddrDepdntTaxInfo_DELETE
+DELETE {{server}}/partners/A_CustSlsAreaAddrDepdntTaxInfo(Customer='fo-2802501',SalesOrganization='2501',DistributionChannel='01',Division='01',AddressID='fo-2802501',DepartureCountry='501',CustomerTaxCategory='2501')
+Content-Type: application/json
+
+
+### A_CustomerSalesAreaText
+# @name A_CustomerSalesAreaText_GET
+GET {{server}}/partners/A_CustomerSalesAreaText
+
+
+
+### A_CustomerSalesAreaText
+# @name A_CustomerSalesAreaText_POST
+POST {{server}}/partners/A_CustomerSalesAreaText
+Content-Type: application/json
+
+{
+  "Customer": "t-11701018",
+  "SalesOrganization": "1018",
+  "DistributionChannel": "18",
+  "Division": "18",
+  "Language": "18",
+  "LongTextID": "1018",
+  "LongText": "LongText-11701018"
+}
+
+
+### A_CustomerSalesAreaText
+# @name A_CustomerSalesAreaText_PATCH
+PATCH {{server}}/partners/A_CustomerSalesAreaText(Customer='t-11701018',SalesOrganization='1018',DistributionChannel='18',Division='18',Language='18',LongTextID='1018')
+Content-Type: application/json
+
+{
+  "Customer": "t-11701018",
+  "SalesOrganization": "1018",
+  "DistributionChannel": "18",
+  "Division": "18",
+  "Language": "18",
+  "LongTextID": "1018",
+  "LongText": "LongText-11701018"
+}
+
+
+### A_CustomerSalesAreaText
+# @name A_CustomerSalesAreaText_DELETE
+DELETE {{server}}/partners/A_CustomerSalesAreaText(Customer='t-11701018',SalesOrganization='1018',DistributionChannel='18',Division='18',Language='18',LongTextID='1018')
+Content-Type: application/json
+
+
+### A_CustSlsAreaAddrDepdntInfo
+# @name A_CustSlsAreaAddrDepdntInfo_GET
+GET {{server}}/partners/A_CustSlsAreaAddrDepdntInfo
+
+
+
+### A_CustSlsAreaAddrDepdntInfo
+# @name A_CustSlsAreaAddrDepdntInfo_POST
+POST {{server}}/partners/A_CustSlsAreaAddrDepdntInfo
+Content-Type: application/json
+
+{
+  "Customer": "o-27683249",
+  "SalesOrganization": "3249",
+  "DistributionChannel": "49",
+  "Division": "49",
+  "AddressID": "o-27683249",
+  "IncotermsClassification": "249",
+  "IncotermsLocation1": "IncotermsLocation1-27683249",
+  "IncotermsLocation2": "IncotermsLocation2-27683249",
+  "IncotermsSupChnLoc1AddlUUID": "27683249-057d-452f-9135-e811ef8230e5",
+  "IncotermsSupChnLoc2AddlUUID": "27683249-8cd6-4540-8515-28c6bee6b882",
+  "IncotermsSupChnDvtgLocAddlUUID": "27683249-6fbf-479c-b9b2-48fbda595e14",
+  "DeliveryIsBlocked": "49",
+  "SalesOffice": "3249",
+  "SalesGroup": "249",
+  "ShippingCondition": "49",
+  "SupplyingPlant": "3249",
+  "IncotermsVersion": "3249"
+}
+
+
+### A_CustSlsAreaAddrDepdntInfo
+# @name A_CustSlsAreaAddrDepdntInfo_PATCH
+PATCH {{server}}/partners/A_CustSlsAreaAddrDepdntInfo(Customer='o-27683249',SalesOrganization='3249',DistributionChannel='49',Division='49',AddressID='o-27683249')
+Content-Type: application/json
+
+{
+  "Customer": "o-27683249",
+  "SalesOrganization": "3249",
+  "DistributionChannel": "49",
+  "Division": "49",
+  "AddressID": "o-27683249",
+  "IncotermsClassification": "249",
+  "IncotermsLocation1": "IncotermsLocation1-27683249",
+  "IncotermsLocation2": "IncotermsLocation2-27683249",
+  "IncotermsSupChnLoc1AddlUUID": "27683249-057d-452f-9135-e811ef8230e5",
+  "IncotermsSupChnLoc2AddlUUID": "27683249-8cd6-4540-8515-28c6bee6b882",
+  "IncotermsSupChnDvtgLocAddlUUID": "27683249-6fbf-479c-b9b2-48fbda595e14",
+  "DeliveryIsBlocked": "49",
+  "SalesOffice": "3249",
+  "SalesGroup": "249",
+  "ShippingCondition": "49",
+  "SupplyingPlant": "3249",
+  "IncotermsVersion": "3249"
+}
+
+
+### A_CustSlsAreaAddrDepdntInfo
+# @name A_CustSlsAreaAddrDepdntInfo_DELETE
+DELETE {{server}}/partners/A_CustSlsAreaAddrDepdntInfo(Customer='o-27683249',SalesOrganization='3249',DistributionChannel='49',Division='49',AddressID='o-27683249')
+Content-Type: application/json
+
+
+### A_CustomerTaxGrouping
+# @name A_CustomerTaxGrouping_GET
+GET {{server}}/partners/A_CustomerTaxGrouping
+
+
+
+### A_CustomerTaxGrouping
+# @name A_CustomerTaxGrouping_POST
+POST {{server}}/partners/A_CustomerTaxGrouping
+Content-Type: application/json
+
+{
+  "Customer": "g-22400337",
+  "CustomerTaxGroupingCode": "337",
+  "CustTaxGrpExemptionCertificate": "ficate-22400337",
+  "CustTaxGroupExemptionRate": 7.87,
+  "CustTaxGroupExemptionStartDate": "2011-04-06",
+  "CustTaxGroupExemptionEndDate": "2019-12-25",
+  "CustTaxGroupSubjectedStartDate": "2000-12-11",
+  "CustTaxGroupSubjectedEndDate": "2019-05-25"
+}
+
+
+### A_CustomerTaxGrouping
+# @name A_CustomerTaxGrouping_PATCH
+PATCH {{server}}/partners/A_CustomerTaxGrouping(Customer='g-22400337',CustomerTaxGroupingCode='337')
+Content-Type: application/json
+
+{
+  "Customer": "g-22400337",
+  "CustomerTaxGroupingCode": "337",
+  "CustTaxGrpExemptionCertificate": "ficate-22400337",
+  "CustTaxGroupExemptionRate": 7.87,
+  "CustTaxGroupExemptionStartDate": "2011-04-06",
+  "CustTaxGroupExemptionEndDate": "2019-12-25",
+  "CustTaxGroupSubjectedStartDate": "2000-12-11",
+  "CustTaxGroupSubjectedEndDate": "2019-05-25"
+}
+
+
+### A_CustomerTaxGrouping
+# @name A_CustomerTaxGrouping_DELETE
+DELETE {{server}}/partners/A_CustomerTaxGrouping(Customer='g-22400337',CustomerTaxGroupingCode='337')
+Content-Type: application/json
+
+
+### A_CustomerText
+# @name A_CustomerText_GET
+GET {{server}}/partners/A_CustomerText
+
+
+
+### A_CustomerText
+# @name A_CustomerText_POST
+POST {{server}}/partners/A_CustomerText
+Content-Type: application/json
+
+{
+  "Customer": "xt-6798660",
+  "Language": "60",
+  "LongTextID": "8660",
+  "LongText": "LongText-6798660"
+}
+
+
+### A_CustomerText
+# @name A_CustomerText_PATCH
+PATCH {{server}}/partners/A_CustomerText(Customer='xt-6798660',Language='60',LongTextID='8660')
+Content-Type: application/json
+
+{
+  "Customer": "xt-6798660",
+  "Language": "60",
+  "LongTextID": "8660",
+  "LongText": "LongText-6798660"
+}
+
+
+### A_CustomerText
+# @name A_CustomerText_DELETE
+DELETE {{server}}/partners/A_CustomerText(Customer='xt-6798660',Language='60',LongTextID='8660')
+Content-Type: application/json
+
+
+### A_CustomerUnloadingPoint
+# @name A_CustomerUnloadingPoint_GET
+GET {{server}}/partners/A_CustomerUnloadingPoint
+
+
+
+### A_CustomerUnloadingPoint
+# @name A_CustomerUnloadingPoint_POST
+POST {{server}}/partners/A_CustomerUnloadingPoint
+Content-Type: application/json
+
+{
+  "Customer": "t-12491464",
+  "UnloadingPointName": "erUnloadingPoint-12491464",
+  "CustomerFactoryCalenderCode": "64",
+  "BPGoodsReceivingHoursCode": "464",
+  "IsDfltBPUnloadingPoint": true,
+  "MondayMorningOpeningTime": "22:59:53",
+  "MondayMorningClosingTime": "22:59:53",
+  "MondayAfternoonOpeningTime": "22:59:53",
+  "MondayAfternoonClosingTime": "22:59:53",
+  "TuesdayMorningOpeningTime": "22:59:53",
+  "TuesdayMorningClosingTime": "22:59:53",
+  "TuesdayAfternoonOpeningTime": "22:59:53",
+  "TuesdayAfternoonClosingTime": "22:59:53",
+  "WednesdayMorningOpeningTime": "22:59:53",
+  "WednesdayMorningClosingTime": "22:59:53",
+  "WednesdayAfternoonOpeningTime": "22:59:53",
+  "WednesdayAfternoonClosingTime": "22:59:53",
+  "ThursdayMorningOpeningTime": "22:59:53",
+  "ThursdayMorningClosingTime": "22:59:53",
+  "ThursdayAfternoonOpeningTime": "22:59:53",
+  "ThursdayAfternoonClosingTime": "22:59:53",
+  "FridayMorningOpeningTime": "22:59:53",
+  "FridayMorningClosingTime": "22:59:53",
+  "FridayAfternoonOpeningTime": "22:59:53",
+  "FridayAfternoonClosingTime": "22:59:53",
+  "SaturdayMorningOpeningTime": "22:59:53",
+  "SaturdayMorningClosingTime": "22:59:53",
+  "SaturdayAfternoonOpeningTime": "22:59:53",
+  "SaturdayAfternoonClosingTime": "22:59:53",
+  "SundayMorningOpeningTime": "22:59:53",
+  "SundayMorningClosingTime": "22:59:53",
+  "SundayAfternoonOpeningTime": "22:59:53",
+  "SundayAfternoonClosingTime": "22:59:53"
+}
+
+
+### A_CustomerUnloadingPoint
+# @name A_CustomerUnloadingPoint_PATCH
+PATCH {{server}}/partners/A_CustomerUnloadingPoint(Customer='t-12491464',UnloadingPointName='erUnloadingPoint-12491464')
+Content-Type: application/json
+
+{
+  "Customer": "t-12491464",
+  "UnloadingPointName": "erUnloadingPoint-12491464",
+  "CustomerFactoryCalenderCode": "64",
+  "BPGoodsReceivingHoursCode": "464",
+  "IsDfltBPUnloadingPoint": true,
+  "MondayMorningOpeningTime": "22:59:53",
+  "MondayMorningClosingTime": "22:59:53",
+  "MondayAfternoonOpeningTime": "22:59:53",
+  "MondayAfternoonClosingTime": "22:59:53",
+  "TuesdayMorningOpeningTime": "22:59:53",
+  "TuesdayMorningClosingTime": "22:59:53",
+  "TuesdayAfternoonOpeningTime": "22:59:53",
+  "TuesdayAfternoonClosingTime": "22:59:53",
+  "WednesdayMorningOpeningTime": "22:59:53",
+  "WednesdayMorningClosingTime": "22:59:53",
+  "WednesdayAfternoonOpeningTime": "22:59:53",
+  "WednesdayAfternoonClosingTime": "22:59:53",
+  "ThursdayMorningOpeningTime": "22:59:53",
+  "ThursdayMorningClosingTime": "22:59:53",
+  "ThursdayAfternoonOpeningTime": "22:59:53",
+  "ThursdayAfternoonClosingTime": "22:59:53",
+  "FridayMorningOpeningTime": "22:59:53",
+  "FridayMorningClosingTime": "22:59:53",
+  "FridayAfternoonOpeningTime": "22:59:53",
+  "FridayAfternoonClosingTime": "22:59:53",
+  "SaturdayMorningOpeningTime": "22:59:53",
+  "SaturdayMorningClosingTime": "22:59:53",
+  "SaturdayAfternoonOpeningTime": "22:59:53",
+  "SaturdayAfternoonClosingTime": "22:59:53",
+  "SundayMorningOpeningTime": "22:59:53",
+  "SundayMorningClosingTime": "22:59:53",
+  "SundayAfternoonOpeningTime": "22:59:53",
+  "SundayAfternoonClosingTime": "22:59:53"
+}
+
+
+### A_CustomerUnloadingPoint
+# @name A_CustomerUnloadingPoint_DELETE
+DELETE {{server}}/partners/A_CustomerUnloadingPoint(Customer='t-12491464',UnloadingPointName='erUnloadingPoint-12491464')
+Content-Type: application/json
+
+
+### A_CustUnldgPtAddrDepdntInfo
+# @name A_CustUnldgPtAddrDepdntInfo_GET
+GET {{server}}/partners/A_CustUnldgPtAddrDepdntInfo
+
+
+
+### A_CustUnldgPtAddrDepdntInfo
+# @name A_CustUnldgPtAddrDepdntInfo_POST
+POST {{server}}/partners/A_CustUnldgPtAddrDepdntInfo
+Content-Type: application/json
+
+{
+  "Customer": "o-20723091",
+  "AddressID": "o-20723091",
+  "UnloadingPointName": "PtAddrDepdntInfo-20723091",
+  "CustomerFactoryCalenderCode": "91",
+  "BPGoodsReceivingHoursCode": "091",
+  "IsDfltBPUnloadingPoint": false,
+  "MondayMorningOpeningTime": "22:59:53",
+  "MondayMorningClosingTime": "22:59:53",
+  "MondayAfternoonOpeningTime": "22:59:53",
+  "MondayAfternoonClosingTime": "22:59:53",
+  "TuesdayMorningOpeningTime": "22:59:53",
+  "TuesdayMorningClosingTime": "22:59:53",
+  "TuesdayAfternoonOpeningTime": "22:59:53",
+  "TuesdayAfternoonClosingTime": "22:59:53",
+  "WednesdayMorningOpeningTime": "22:59:53",
+  "WednesdayMorningClosingTime": "22:59:53",
+  "WednesdayAfternoonOpeningTime": "22:59:53",
+  "WednesdayAfternoonClosingTime": "22:59:53",
+  "ThursdayMorningOpeningTime": "22:59:53",
+  "ThursdayMorningClosingTime": "22:59:53",
+  "ThursdayAfternoonOpeningTime": "22:59:53",
+  "ThursdayAfternoonClosingTime": "22:59:53",
+  "FridayMorningOpeningTime": "22:59:53",
+  "FridayMorningClosingTime": "22:59:53",
+  "FridayAfternoonOpeningTime": "22:59:53",
+  "FridayAfternoonClosingTime": "22:59:53",
+  "SaturdayMorningOpeningTime": "22:59:53",
+  "SaturdayMorningClosingTime": "22:59:53",
+  "SaturdayAfternoonOpeningTime": "22:59:53",
+  "SaturdayAfternoonClosingTime": "22:59:53",
+  "SundayMorningOpeningTime": "22:59:53",
+  "SundayMorningClosingTime": "22:59:53",
+  "SundayAfternoonOpeningTime": "22:59:53",
+  "SundayAfternoonClosingTime": "22:59:53"
+}
+
+
+### A_CustUnldgPtAddrDepdntInfo
+# @name A_CustUnldgPtAddrDepdntInfo_PATCH
+PATCH {{server}}/partners/A_CustUnldgPtAddrDepdntInfo(Customer='o-20723091',AddressID='o-20723091',UnloadingPointName='PtAddrDepdntInfo-20723091')
+Content-Type: application/json
+
+{
+  "Customer": "o-20723091",
+  "AddressID": "o-20723091",
+  "UnloadingPointName": "PtAddrDepdntInfo-20723091",
+  "CustomerFactoryCalenderCode": "91",
+  "BPGoodsReceivingHoursCode": "091",
+  "IsDfltBPUnloadingPoint": false,
+  "MondayMorningOpeningTime": "22:59:53",
+  "MondayMorningClosingTime": "22:59:53",
+  "MondayAfternoonOpeningTime": "22:59:53",
+  "MondayAfternoonClosingTime": "22:59:53",
+  "TuesdayMorningOpeningTime": "22:59:53",
+  "TuesdayMorningClosingTime": "22:59:53",
+  "TuesdayAfternoonOpeningTime": "22:59:53",
+  "TuesdayAfternoonClosingTime": "22:59:53",
+  "WednesdayMorningOpeningTime": "22:59:53",
+  "WednesdayMorningClosingTime": "22:59:53",
+  "WednesdayAfternoonOpeningTime": "22:59:53",
+  "WednesdayAfternoonClosingTime": "22:59:53",
+  "ThursdayMorningOpeningTime": "22:59:53",
+  "ThursdayMorningClosingTime": "22:59:53",
+  "ThursdayAfternoonOpeningTime": "22:59:53",
+  "ThursdayAfternoonClosingTime": "22:59:53",
+  "FridayMorningOpeningTime": "22:59:53",
+  "FridayMorningClosingTime": "22:59:53",
+  "FridayAfternoonOpeningTime": "22:59:53",
+  "FridayAfternoonClosingTime": "22:59:53",
+  "SaturdayMorningOpeningTime": "22:59:53",
+  "SaturdayMorningClosingTime": "22:59:53",
+  "SaturdayAfternoonOpeningTime": "22:59:53",
+  "SaturdayAfternoonClosingTime": "22:59:53",
+  "SundayMorningOpeningTime": "22:59:53",
+  "SundayMorningClosingTime": "22:59:53",
+  "SundayAfternoonOpeningTime": "22:59:53",
+  "SundayAfternoonClosingTime": "22:59:53"
+}
+
+
+### A_CustUnldgPtAddrDepdntInfo
+# @name A_CustUnldgPtAddrDepdntInfo_DELETE
+DELETE {{server}}/partners/A_CustUnldgPtAddrDepdntInfo(Customer='o-20723091',AddressID='o-20723091',UnloadingPointName='PtAddrDepdntInfo-20723091')
+Content-Type: application/json
+
+
+### A_BusinessPartnerPaymentCard
+# @name A_BusinessPartnerPaymentCard_GET
+GET {{server}}/partners/A_BusinessPartnerPaymentCard
+
+
+
+### A_BusinessPartnerPaymentCard
+# @name A_BusinessPartnerPaymentCard_POST
+POST {{server}}/partners/A_BusinessPartnerPaymentCard
+Content-Type: application/json
+
+{
+  "BusinessPartner": "d-12806157",
+  "PaymentCardID": "806157",
+  "PaymentCardType": "6157",
+  "CardNumber": "rtnerPaymentCard-12806157",
+  "IsStandardCard": false,
+  "CardDescription": "CardDescription-12806157",
+  "ValidityDate": "2017-06-28",
+  "ValidityEndDate": "2009-09-19",
+  "CardHolder": "CardHolder-12806157",
+  "CardIssuingBank": "CardIssuingBank-12806157",
+  "CardIssueDate": "2011-12-19",
+  "PaymentCardLock": "57",
+  "MaskedCardNumber": "MaskedCardNumber-12806157"
+}
+
+
+### A_BusinessPartnerPaymentCard
+# @name A_BusinessPartnerPaymentCard_PATCH
+PATCH {{server}}/partners/A_BusinessPartnerPaymentCard(BusinessPartner='d-12806157',PaymentCardID='806157',PaymentCardType='6157',CardNumber='rtnerPaymentCard-12806157')
+Content-Type: application/json
+
+{
+  "BusinessPartner": "d-12806157",
+  "PaymentCardID": "806157",
+  "PaymentCardType": "6157",
+  "CardNumber": "rtnerPaymentCard-12806157",
+  "IsStandardCard": false,
+  "CardDescription": "CardDescription-12806157",
+  "ValidityDate": "2017-06-28",
+  "ValidityEndDate": "2009-09-19",
+  "CardHolder": "CardHolder-12806157",
+  "CardIssuingBank": "CardIssuingBank-12806157",
+  "CardIssueDate": "2011-12-19",
+  "PaymentCardLock": "57",
+  "MaskedCardNumber": "MaskedCardNumber-12806157"
+}
+
+
+### A_BusinessPartnerPaymentCard
+# @name A_BusinessPartnerPaymentCard_DELETE
+DELETE {{server}}/partners/A_BusinessPartnerPaymentCard(BusinessPartner='d-12806157',PaymentCardID='806157',PaymentCardType='6157',CardNumber='rtnerPaymentCard-12806157')
+Content-Type: application/json
+
+
+### A_Supplier
+# @name A_Supplier_GET
+GET {{server}}/partners/A_Supplier
+
+
+
+### A_Supplier
+# @name A_Supplier_POST
+POST {{server}}/partners/A_Supplier
+Content-Type: application/json
+
+{
+  "Supplier": "r-30640390",
+  "AlternativePayeeAccountNumber": "r-30640390",
+  "AuthorizationGroup": "0390",
+  "BusinessPartnerPanNumber": "BusinessPartnerPanNumber-30640390",
+  "CreatedByUser": "ser-30640390",
+  "CreationDate": "2015-10-16",
+  "Customer": "r-30640390",
+  "PaymentIsBlockedForSupplier": true,
+  "PostingIsBlocked": true,
+  "PurchasingIsBlocked": true,
+  "SupplierAccountGroup": "0390",
+  "SupplierFullName": "SupplierFullName-30640390",
+  "SupplierName": "SupplierName-30640390",
+  "VATRegistration": "egistration-30640390",
+  "BirthDate": "2008-06-03",
+  "ConcatenatedInternationalLocNo": "tionalLocNo-30640390",
+  "DeletionIndicator": true,
+  "FiscalAddress": "s-30640390",
+  "Industry": "0390",
+  "InternationalLocationNumber1": "0640390",
+  "InternationalLocationNumber2": "40390",
+  "InternationalLocationNumber3": "0",
+  "IsNaturalPerson": "0",
+  "PaymentReason": "0390",
+  "ResponsibleType": "90",
+  "SuplrQltyInProcmtCertfnValidTo": "2007-01-18",
+  "SuplrQualityManagementSystem": "0390",
+  "SupplierCorporateGroup": "p-30640390",
+  "SupplierProcurementBlock": "90",
+  "TaxNumber1": "Number1-30640390",
+  "TaxNumber2": "r2-30640390",
+  "TaxNumber3": "axNumber3-30640390",
+  "TaxNumber4": "axNumber4-30640390",
+  "TaxNumber5": "TaxNumber5-30640390",
+  "TaxNumberResponsible": "sponsible-30640390",
+  "TaxNumberType": "90",
+  "SuplrProofOfDelivRlvtCode": "0",
+  "BR_TaxIsSplit": true,
+  "DataExchangeInstructionKey": "90",
+  "JP_SuplrAmtInCapitalAmount": 1591347.31,
+  "JP_SupplierCapitalAmountCrcy": "40390"
+}
+
+
+### A_Supplier
+# @name A_Supplier_PATCH
+PATCH {{server}}/partners/A_Supplier/r-30640390
+Content-Type: application/json
+
+{
+  "Supplier": "r-30640390",
+  "AlternativePayeeAccountNumber": "r-30640390",
+  "AuthorizationGroup": "0390",
+  "BusinessPartnerPanNumber": "BusinessPartnerPanNumber-30640390",
+  "CreatedByUser": "ser-30640390",
+  "CreationDate": "2015-10-16",
+  "Customer": "r-30640390",
+  "PaymentIsBlockedForSupplier": true,
+  "PostingIsBlocked": true,
+  "PurchasingIsBlocked": true,
+  "SupplierAccountGroup": "0390",
+  "SupplierFullName": "SupplierFullName-30640390",
+  "SupplierName": "SupplierName-30640390",
+  "VATRegistration": "egistration-30640390",
+  "BirthDate": "2008-06-03",
+  "ConcatenatedInternationalLocNo": "tionalLocNo-30640390",
+  "DeletionIndicator": true,
+  "FiscalAddress": "s-30640390",
+  "Industry": "0390",
+  "InternationalLocationNumber1": "0640390",
+  "InternationalLocationNumber2": "40390",
+  "InternationalLocationNumber3": "0",
+  "IsNaturalPerson": "0",
+  "PaymentReason": "0390",
+  "ResponsibleType": "90",
+  "SuplrQltyInProcmtCertfnValidTo": "2007-01-18",
+  "SuplrQualityManagementSystem": "0390",
+  "SupplierCorporateGroup": "p-30640390",
+  "SupplierProcurementBlock": "90",
+  "TaxNumber1": "Number1-30640390",
+  "TaxNumber2": "r2-30640390",
+  "TaxNumber3": "axNumber3-30640390",
+  "TaxNumber4": "axNumber4-30640390",
+  "TaxNumber5": "TaxNumber5-30640390",
+  "TaxNumberResponsible": "sponsible-30640390",
+  "TaxNumberType": "90",
+  "SuplrProofOfDelivRlvtCode": "0",
+  "BR_TaxIsSplit": true,
+  "DataExchangeInstructionKey": "90",
+  "JP_SuplrAmtInCapitalAmount": 1591347.31,
+  "JP_SupplierCapitalAmountCrcy": "40390"
+}
+
+
+### A_Supplier
+# @name A_Supplier_DELETE
+DELETE {{server}}/partners/A_Supplier/r-30640390
+Content-Type: application/json
+
+
+### A_SupplierCompany
+# @name A_SupplierCompany_GET
+GET {{server}}/partners/A_SupplierCompany
+
+
+
+### A_SupplierCompany
+# @name A_SupplierCompany_POST
+POST {{server}}/partners/A_SupplierCompany
+Content-Type: application/json
+
+{
+  "Supplier": "ny-1862842",
+  "CompanyCode": "2842",
+  "AuthorizationGroup": "2842",
+  "CompanyCodeName": "CompanyCodeName-1862842",
+  "PaymentBlockingReason": "2",
+  "SupplierIsBlockedForPosting": true,
+  "AccountingClerk": "42",
+  "AccountingClerkFaxNumber": "ccountingClerkFaxNumber-1862842",
+  "AccountingClerkPhoneNumber": "untingClerkPhoneNumber-1862842",
+  "SupplierClerk": "erClerk-1862842",
+  "SupplierClerkURL": "SupplierClerkURL-1862842",
+  "PaymentMethodsList": "st-1862842",
+  "PaymentReason": "2842",
+  "PaymentTerms": "2842",
+  "ClearCustomerSupplier": true,
+  "IsToBeLocallyProcessed": true,
+  "ItemIsToBePaidSeparately": true,
+  "PaymentIsToBeSentByEDI": true,
+  "HouseBank": "62842",
+  "CheckPaidDurationInDays": 973,
+  "Currency": "62842",
+  "BillOfExchLmtAmtInCoCodeCrcy": 28049443.259,
+  "SupplierClerkIDBySupplier": "lier-1862842",
+  "ReconciliationAccount": "nt-1862842",
+  "InterestCalculationCode": "42",
+  "InterestCalculationDate": "2013-10-18",
+  "IntrstCalcFrequencyInMonths": "42",
+  "SupplierHeadOffice": "ce-1862842",
+  "AlternativePayee": "ee-1862842",
+  "LayoutSortingRule": "842",
+  "APARToleranceGroup": "2842",
+  "SupplierCertificationDate": "2000-12-08",
+  "SupplierAccountNote": "SupplierAccountNote-1862842",
+  "WithholdingTaxCountry": "842",
+  "DeletionIndicator": true,
+  "CashPlanningGroup": "up-1862842",
+  "IsToBeCheckedForDuplicates": true,
+  "MinorityGroup": "842",
+  "SupplierAccountGroup": "2842",
+  "to_Supplier": {
+    "Supplier": "r-30640390"
+  }
+}
+
+
+### A_SupplierCompany
+# @name A_SupplierCompany_PATCH
+PATCH {{server}}/partners/A_SupplierCompany(Supplier='ny-1862842',CompanyCode='2842')
+Content-Type: application/json
+
+{
+  "Supplier": "ny-1862842",
+  "CompanyCode": "2842",
+  "AuthorizationGroup": "2842",
+  "CompanyCodeName": "CompanyCodeName-1862842",
+  "PaymentBlockingReason": "2",
+  "SupplierIsBlockedForPosting": true,
+  "AccountingClerk": "42",
+  "AccountingClerkFaxNumber": "ccountingClerkFaxNumber-1862842",
+  "AccountingClerkPhoneNumber": "untingClerkPhoneNumber-1862842",
+  "SupplierClerk": "erClerk-1862842",
+  "SupplierClerkURL": "SupplierClerkURL-1862842",
+  "PaymentMethodsList": "st-1862842",
+  "PaymentReason": "2842",
+  "PaymentTerms": "2842",
+  "ClearCustomerSupplier": true,
+  "IsToBeLocallyProcessed": true,
+  "ItemIsToBePaidSeparately": true,
+  "PaymentIsToBeSentByEDI": true,
+  "HouseBank": "62842",
+  "CheckPaidDurationInDays": 973,
+  "Currency": "62842",
+  "BillOfExchLmtAmtInCoCodeCrcy": 28049443.259,
+  "SupplierClerkIDBySupplier": "lier-1862842",
+  "ReconciliationAccount": "nt-1862842",
+  "InterestCalculationCode": "42",
+  "InterestCalculationDate": "2013-10-18",
+  "IntrstCalcFrequencyInMonths": "42",
+  "SupplierHeadOffice": "ce-1862842",
+  "AlternativePayee": "ee-1862842",
+  "LayoutSortingRule": "842",
+  "APARToleranceGroup": "2842",
+  "SupplierCertificationDate": "2000-12-08",
+  "SupplierAccountNote": "SupplierAccountNote-1862842",
+  "WithholdingTaxCountry": "842",
+  "DeletionIndicator": true,
+  "CashPlanningGroup": "up-1862842",
+  "IsToBeCheckedForDuplicates": true,
+  "MinorityGroup": "842",
+  "SupplierAccountGroup": "2842",
+  "to_Supplier": {
+    "Supplier": "r-30640390"
+  }
+}
+
+
+### A_SupplierCompany
+# @name A_SupplierCompany_DELETE
+DELETE {{server}}/partners/A_SupplierCompany(Supplier='ny-1862842',CompanyCode='2842')
+Content-Type: application/json
+
+
+### A_SupplierCompanyText
+# @name A_SupplierCompanyText_GET
+GET {{server}}/partners/A_SupplierCompanyText
+
+
+
+### A_SupplierCompanyText
+# @name A_SupplierCompanyText_POST
+POST {{server}}/partners/A_SupplierCompanyText
+Content-Type: application/json
+
+{
+  "Supplier": "t-26871895",
+  "CompanyCode": "1895",
+  "Language": "95",
+  "LongTextID": "1895",
+  "LongText": "LongText-26871895"
+}
+
+
+### A_SupplierCompanyText
+# @name A_SupplierCompanyText_PATCH
+PATCH {{server}}/partners/A_SupplierCompanyText(Supplier='t-26871895',CompanyCode='1895',Language='95',LongTextID='1895')
+Content-Type: application/json
+
+{
+  "Supplier": "t-26871895",
+  "CompanyCode": "1895",
+  "Language": "95",
+  "LongTextID": "1895",
+  "LongText": "LongText-26871895"
+}
+
+
+### A_SupplierCompanyText
+# @name A_SupplierCompanyText_DELETE
+DELETE {{server}}/partners/A_SupplierCompanyText(Supplier='t-26871895',CompanyCode='1895',Language='95',LongTextID='1895')
+Content-Type: application/json
+
+
+### A_SupplierDunning
+# @name A_SupplierDunning_GET
+GET {{server}}/partners/A_SupplierDunning
+
+
+
+### A_SupplierDunning
+# @name A_SupplierDunning_POST
+POST {{server}}/partners/A_SupplierDunning
+Content-Type: application/json
+
+{
+  "Supplier": "g-20162226",
+  "CompanyCode": "2226",
+  "DunningArea": "26",
+  "DunningBlock": "6",
+  "DunningLevel": "6",
+  "DunningProcedure": "2226",
+  "DunningRecipient": "t-20162226",
+  "LastDunnedOn": "2001-06-26",
+  "LegDunningProcedureOn": "2018-10-26",
+  "DunningClerk": "26",
+  "AuthorizationGroup": "2226",
+  "SupplierAccountGroup": "2226"
+}
+
+
+### A_SupplierDunning
+# @name A_SupplierDunning_PATCH
+PATCH {{server}}/partners/A_SupplierDunning(Supplier='g-20162226',CompanyCode='2226',DunningArea='26')
+Content-Type: application/json
+
+{
+  "Supplier": "g-20162226",
+  "CompanyCode": "2226",
+  "DunningArea": "26",
+  "DunningBlock": "6",
+  "DunningLevel": "6",
+  "DunningProcedure": "2226",
+  "DunningRecipient": "t-20162226",
+  "LastDunnedOn": "2001-06-26",
+  "LegDunningProcedureOn": "2018-10-26",
+  "DunningClerk": "26",
+  "AuthorizationGroup": "2226",
+  "SupplierAccountGroup": "2226"
+}
+
+
+### A_SupplierDunning
+# @name A_SupplierDunning_DELETE
+DELETE {{server}}/partners/A_SupplierDunning(Supplier='g-20162226',CompanyCode='2226',DunningArea='26')
+Content-Type: application/json
+
+
+### A_SupplierWithHoldingTax
+# @name A_SupplierWithHoldingTax_GET
+GET {{server}}/partners/A_SupplierWithHoldingTax
+
+
+
+### A_SupplierWithHoldingTax
+# @name A_SupplierWithHoldingTax_POST
+POST {{server}}/partners/A_SupplierWithHoldingTax
+Content-Type: application/json
+
+{
+  "Supplier": "x-13800866",
+  "CompanyCode": "0866",
+  "WithholdingTaxType": "66",
+  "ExemptionDateBegin": "2017-06-03",
+  "ExemptionDateEnd": "2010-12-29",
+  "ExemptionReason": "66",
+  "IsWithholdingTaxSubject": true,
+  "RecipientType": "66",
+  "WithholdingTaxCertificate": "ngTaxCertificate-13800866",
+  "WithholdingTaxCode": "66",
+  "WithholdingTaxExmptPercent": 130.3,
+  "WithholdingTaxNumber": "xNumber-13800866",
+  "AuthorizationGroup": "0866"
+}
+
+
+### A_SupplierWithHoldingTax
+# @name A_SupplierWithHoldingTax_PATCH
+PATCH {{server}}/partners/A_SupplierWithHoldingTax(Supplier='x-13800866',CompanyCode='0866',WithholdingTaxType='66')
+Content-Type: application/json
+
+{
+  "Supplier": "x-13800866",
+  "CompanyCode": "0866",
+  "WithholdingTaxType": "66",
+  "ExemptionDateBegin": "2017-06-03",
+  "ExemptionDateEnd": "2010-12-29",
+  "ExemptionReason": "66",
+  "IsWithholdingTaxSubject": true,
+  "RecipientType": "66",
+  "WithholdingTaxCertificate": "ngTaxCertificate-13800866",
+  "WithholdingTaxCode": "66",
+  "WithholdingTaxExmptPercent": 130.3,
+  "WithholdingTaxNumber": "xNumber-13800866",
+  "AuthorizationGroup": "0866"
+}
+
+
+### A_SupplierWithHoldingTax
+# @name A_SupplierWithHoldingTax_DELETE
+DELETE {{server}}/partners/A_SupplierWithHoldingTax(Supplier='x-13800866',CompanyCode='0866',WithholdingTaxType='66')
+Content-Type: application/json
+
+
+### A_SupplierPurchasingOrg
+# @name A_SupplierPurchasingOrg_GET
+GET {{server}}/partners/A_SupplierPurchasingOrg
+
+
+
+### A_SupplierPurchasingOrg
+# @name A_SupplierPurchasingOrg_POST
+POST {{server}}/partners/A_SupplierPurchasingOrg
+Content-Type: application/json
+
+{
+  "Supplier": "g-20303272",
+  "PurchasingOrganization": "3272",
+  "AutomaticEvaluatedRcptSettlmt": true,
+  "CalculationSchemaGroupCode": "72",
+  "DeletionIndicator": true,
+  "EvaldReceiptSettlementIsActive": true,
+  "IncotermsClassification": "272",
+  "IncotermsTransferLocation": "rmsTransferLocation-20303272",
+  "IncotermsVersion": "3272",
+  "IncotermsLocation1": "IncotermsLocation1-20303272",
+  "IncotermsLocation2": "IncotermsLocation2-20303272",
+  "IncotermsSupChnLoc1AddlUUID": "20303272-eec7-40d4-b816-fdf0a2461f7e",
+  "IncotermsSupChnLoc2AddlUUID": "20303272-16de-4ca7-8581-bbe4485e7d60",
+  "IncotermsSupChnDvtgLocAddlUUID": "20303272-2a75-4ac7-88bc-18f7e32eca4a",
+  "IntrastatCrsBorderTrMode": "2",
+  "InvoiceIsGoodsReceiptBased": true,
+  "InvoiceIsMMServiceEntryBased": true,
+  "MaterialPlannedDeliveryDurn": 865,
+  "MinimumOrderAmount": 26420655.118,
+  "PaymentTerms": "3272",
+  "PlanningCycle": "272",
+  "PricingDateControl": "2",
+  "ProdStockAndSlsDataTransfPrfl": "3272",
+  "ProductUnitGroup": "3272",
+  "PurOrdAutoGenerationIsAllowed": true,
+  "PurchaseOrderCurrency": "03272",
+  "PurchasingGroup": "272",
+  "PurchasingIsBlockedForSupplier": true,
+  "RoundingProfile": "3272",
+  "ShippingCondition": "72",
+  "SuplrDiscountInKindIsGranted": true,
+  "SuplrInvcRevalIsAllowed": true,
+  "SuplrIsRlvtForSettlmtMgmt": true,
+  "SuplrPurgOrgIsRlvtForPriceDetn": true,
+  "SupplierABCClassificationCode": "2",
+  "SupplierAccountNumber": "ber-20303272",
+  "SupplierIsReturnsSupplier": true,
+  "SupplierPhoneNumber": "eNumber-20303272",
+  "SupplierRespSalesPersonName": "erRespSalesPersonName-20303272",
+  "SupplierConfirmationControlKey": "3272",
+  "IsOrderAcknRqd": true,
+  "AuthorizationGroup": "3272",
+  "SupplierAccountGroup": "3272"
+}
+
+
+### A_SupplierPurchasingOrg
+# @name A_SupplierPurchasingOrg_PATCH
+PATCH {{server}}/partners/A_SupplierPurchasingOrg(Supplier='g-20303272',PurchasingOrganization='3272')
+Content-Type: application/json
+
+{
+  "Supplier": "g-20303272",
+  "PurchasingOrganization": "3272",
+  "AutomaticEvaluatedRcptSettlmt": true,
+  "CalculationSchemaGroupCode": "72",
+  "DeletionIndicator": true,
+  "EvaldReceiptSettlementIsActive": true,
+  "IncotermsClassification": "272",
+  "IncotermsTransferLocation": "rmsTransferLocation-20303272",
+  "IncotermsVersion": "3272",
+  "IncotermsLocation1": "IncotermsLocation1-20303272",
+  "IncotermsLocation2": "IncotermsLocation2-20303272",
+  "IncotermsSupChnLoc1AddlUUID": "20303272-eec7-40d4-b816-fdf0a2461f7e",
+  "IncotermsSupChnLoc2AddlUUID": "20303272-16de-4ca7-8581-bbe4485e7d60",
+  "IncotermsSupChnDvtgLocAddlUUID": "20303272-2a75-4ac7-88bc-18f7e32eca4a",
+  "IntrastatCrsBorderTrMode": "2",
+  "InvoiceIsGoodsReceiptBased": true,
+  "InvoiceIsMMServiceEntryBased": true,
+  "MaterialPlannedDeliveryDurn": 865,
+  "MinimumOrderAmount": 26420655.118,
+  "PaymentTerms": "3272",
+  "PlanningCycle": "272",
+  "PricingDateControl": "2",
+  "ProdStockAndSlsDataTransfPrfl": "3272",
+  "ProductUnitGroup": "3272",
+  "PurOrdAutoGenerationIsAllowed": true,
+  "PurchaseOrderCurrency": "03272",
+  "PurchasingGroup": "272",
+  "PurchasingIsBlockedForSupplier": true,
+  "RoundingProfile": "3272",
+  "ShippingCondition": "72",
+  "SuplrDiscountInKindIsGranted": true,
+  "SuplrInvcRevalIsAllowed": true,
+  "SuplrIsRlvtForSettlmtMgmt": true,
+  "SuplrPurgOrgIsRlvtForPriceDetn": true,
+  "SupplierABCClassificationCode": "2",
+  "SupplierAccountNumber": "ber-20303272",
+  "SupplierIsReturnsSupplier": true,
+  "SupplierPhoneNumber": "eNumber-20303272",
+  "SupplierRespSalesPersonName": "erRespSalesPersonName-20303272",
+  "SupplierConfirmationControlKey": "3272",
+  "IsOrderAcknRqd": true,
+  "AuthorizationGroup": "3272",
+  "SupplierAccountGroup": "3272"
+}
+
+
+### A_SupplierPurchasingOrg
+# @name A_SupplierPurchasingOrg_DELETE
+DELETE {{server}}/partners/A_SupplierPurchasingOrg(Supplier='g-20303272',PurchasingOrganization='3272')
+Content-Type: application/json
+
+
+### A_SupplierPartnerFunc
+# @name A_SupplierPartnerFunc_GET
+GET {{server}}/partners/A_SupplierPartnerFunc
+
+
+
+### A_SupplierPartnerFunc
+# @name A_SupplierPartnerFunc_POST
+POST {{server}}/partners/A_SupplierPartnerFunc
+Content-Type: application/json
+
+{
+  "Supplier": "c-16682152",
+  "PurchasingOrganization": "2152",
+  "SupplierSubrange": "682152",
+  "Plant": "2152",
+  "PartnerFunction": "52",
+  "PartnerCounter": "152",
+  "DefaultPartner": true,
+  "CreationDate": "2001-09-27",
+  "CreatedByUser": "ser-16682152",
+  "ReferenceSupplier": "r-16682152",
+  "AuthorizationGroup": "2152"
+}
+
+
+### A_SupplierPartnerFunc
+# @name A_SupplierPartnerFunc_PATCH
+PATCH {{server}}/partners/A_SupplierPartnerFunc(Supplier='c-16682152',PurchasingOrganization='2152',SupplierSubrange='682152',Plant='2152',PartnerFunction='52',PartnerCounter='152')
+Content-Type: application/json
+
+{
+  "Supplier": "c-16682152",
+  "PurchasingOrganization": "2152",
+  "SupplierSubrange": "682152",
+  "Plant": "2152",
+  "PartnerFunction": "52",
+  "PartnerCounter": "152",
+  "DefaultPartner": true,
+  "CreationDate": "2001-09-27",
+  "CreatedByUser": "ser-16682152",
+  "ReferenceSupplier": "r-16682152",
+  "AuthorizationGroup": "2152"
+}
+
+
+### A_SupplierPartnerFunc
+# @name A_SupplierPartnerFunc_DELETE
+DELETE {{server}}/partners/A_SupplierPartnerFunc(Supplier='c-16682152',PurchasingOrganization='2152',SupplierSubrange='682152',Plant='2152',PartnerFunction='52',PartnerCounter='152')
+Content-Type: application/json
+
+
+### A_SupplierPurchasingOrgText
+# @name A_SupplierPurchasingOrgText_GET
+GET {{server}}/partners/A_SupplierPurchasingOrgText
+
+
+
+### A_SupplierPurchasingOrgText
+# @name A_SupplierPurchasingOrgText_POST
+POST {{server}}/partners/A_SupplierPurchasingOrgText
+Content-Type: application/json
+
+{
+  "Supplier": "t-22257317",
+  "PurchasingOrganization": "7317",
+  "Language": "17",
+  "LongTextID": "7317",
+  "LongText": "LongText-22257317"
+}
+
+
+### A_SupplierPurchasingOrgText
+# @name A_SupplierPurchasingOrgText_PATCH
+PATCH {{server}}/partners/A_SupplierPurchasingOrgText(Supplier='t-22257317',PurchasingOrganization='7317',Language='17',LongTextID='7317')
+Content-Type: application/json
+
+{
+  "Supplier": "t-22257317",
+  "PurchasingOrganization": "7317",
+  "Language": "17",
+  "LongTextID": "7317",
+  "LongText": "LongText-22257317"
+}
+
+
+### A_SupplierPurchasingOrgText
+# @name A_SupplierPurchasingOrgText_DELETE
+DELETE {{server}}/partners/A_SupplierPurchasingOrgText(Supplier='t-22257317',PurchasingOrganization='7317',Language='17',LongTextID='7317')
+Content-Type: application/json
+
+
+### A_SupplierText
+# @name A_SupplierText_GET
+GET {{server}}/partners/A_SupplierText
+
+
+
+### A_SupplierText
+# @name A_SupplierText_POST
+POST {{server}}/partners/A_SupplierText
+Content-Type: application/json
+
+{
+  "Supplier": "t-18118002",
+  "Language": "02",
+  "LongTextID": "8002",
+  "LongText": "LongText-18118002"
+}
+
+
+### A_SupplierText
+# @name A_SupplierText_PATCH
+PATCH {{server}}/partners/A_SupplierText(Supplier='t-18118002',Language='02',LongTextID='8002')
+Content-Type: application/json
+
+{
+  "Supplier": "t-18118002",
+  "Language": "02",
+  "LongTextID": "8002",
+  "LongText": "LongText-18118002"
+}
+
+
+### A_SupplierText
+# @name A_SupplierText_DELETE
+DELETE {{server}}/partners/A_SupplierText(Supplier='t-18118002',Language='02',LongTextID='8002')
+Content-Type: application/json
