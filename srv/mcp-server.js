@@ -5,12 +5,12 @@ const { z } = require("zod");
 const fs = require('fs/promises');
 const path = require('path');
 const axios = require('axios');
+const { executeHttpRequest } = require('@sap-cloud-sdk/http-client');
 
 
 module.exports = cds.service.impl(async function () {
   const app = cds.app;
   const api = await cds.connect.to('API_BUSINESS_PARTNER')
- 
 
   const server = new McpServer({
     name: "cap-mcp",
@@ -25,16 +25,16 @@ module.exports = cds.service.impl(async function () {
   server.registerPrompt(
     'Business Partners',
     {
-        title: 'Business Partners Prompt',
-        description: 'Intelligent query assistant for Business Partner entities with dynamic metadata discovery and OData V2 compliance'
+      title: 'Business Partners Prompt',
+      description: 'Intelligent query assistant for Business Partner entities with dynamic metadata discovery and OData V2 compliance'
     },
     () => ({
-        messages: [
-            {
-                role: 'user',
-                content: {
-                    type: 'text',
-                    text: `You are an intelligent Business Partner data assistant. Follow these steps precisely:
+      messages: [
+        {
+          role: 'user',
+          content: {
+            type: 'text',
+            text: `You are an intelligent Business Partner data assistant. Follow these steps precisely:
 
 **1. UNDERSTAND THE SCHEMA**
 - Use Get_Entity_Metadata to explore entity properties and structure
@@ -65,11 +65,11 @@ module.exports = cds.service.impl(async function () {
 - ✓ Retry with corrections if queries fail
 
 Begin by understanding what the user needs, then systematically query the correct entities with proper syntax.`
-                }
-            }
-        ]
+          }
+        }
+      ]
     })
-);
+  );
 
 
   server.registerTool('Get_Entity_Metadata',
@@ -147,14 +147,17 @@ Begin by understanding what the user needs, then systematically query the correc
       if ($inlinecount) queryParams.set('$inlinecount', $inlinecount);
 
       const path = `/${entity}?${queryParams.toString()}`;
+      console.log(path)
       try {
-        const { destination } = api;
-        console.log(destination)
+        const result = await executeHttpRequest(
+          { destinationName: 'API_BUSINESS_PARTNER' },
+          {
+            method: 'GET',
+            url: path
+          }
+        );
+        console.log(JSON.stringify(result.data, null, 2))
 
-        // Make the raw HTTP request
-        const result = await axios.get(`${destination.url}${path}`, {
-          headers: destination.headers
-        });
         return {
           content: [{
             type: 'text',
@@ -175,57 +178,57 @@ Begin by understanding what the user needs, then systematically query the correc
 
 
 
-const csnPath = path.resolve(__dirname, 'csn.json');
+  const csnPath = path.resolve(__dirname, 'csn.json');
 
-server.registerResource(
-    'Business partner entities csn',      
-    'file:///schema/csn',       
+  server.registerResource(
+    'Business partner entities csn',
+    'file:///schema/csn',
     {
-        title: 'Compiled CAP Model (CSN)',
-        description:
-            'Structured CSN representation of Business Partner entities and their relationships.'
+      title: 'Compiled CAP Model (CSN)',
+      description:
+        'Structured CSN representation of Business Partner entities and their relationships.'
     },
     async (uri) => {
-        try {
-            const csnText = await fs.readFile(csnPath, 'utf-8');
-            const stats = await fs.stat(csnPath);
+      try {
+        const csnText = await fs.readFile(csnPath, 'utf-8');
+        const stats = await fs.stat(csnPath);
 
-            return {
-                uri: uri.href,
-                name: 'API_BUSINESS_PARTNER.csn',
-                title: 'Compiled CAP Model (CSN)',
-                description:
-                    'It provides a structured representation of the data model and the relationships between business entities.',
-                mimeType: 'application/json',
-                annotations: {
-                    audience: ['assistant'],
-                    priority: 0.9,
-                    lastModified: stats.mtime.toISOString()
-                },
-                contents: [
-                    {
-                        uri: uri.href,
-                        mimeType: 'application/json',
-                        text: csnText
-                    }
-                ]
-            };
-        } catch (err) {
-            return {
-                uri: uri.href,
-                name: 'error',
-                mimeType: 'text/plain',
-                contents: [
-                    {
-                        uri: uri.href,
-                        mimeType: 'text/plain',
-                        text: `Error loading CSN: ${err.message}`
-                    }
-                ]
-            };
-        }
+        return {
+          uri: uri.href,
+          name: 'API_BUSINESS_PARTNER.csn',
+          title: 'Compiled CAP Model (CSN)',
+          description:
+            'It provides a structured representation of the data model and the relationships between business entities.',
+          mimeType: 'application/json',
+          annotations: {
+            audience: ['assistant'],
+            priority: 0.9,
+            lastModified: stats.mtime.toISOString()
+          },
+          contents: [
+            {
+              uri: uri.href,
+              mimeType: 'application/json',
+              text: csnText
+            }
+          ]
+        };
+      } catch (err) {
+        return {
+          uri: uri.href,
+          name: 'error',
+          mimeType: 'text/plain',
+          contents: [
+            {
+              uri: uri.href,
+              mimeType: 'text/plain',
+              text: `Error loading CSN: ${err.message}`
+            }
+          ]
+        };
+      }
     }
-);
+  );
 
   const transport = new StreamableHTTPServerTransport({});
   await server.connect(transport);

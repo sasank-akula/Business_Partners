@@ -24,7 +24,11 @@ modules:
         properties:
           srv-url: ${default-url}
     requires:
-      []
+      - name: Business_Partners-destination
 
 resources:
-  []
+  - name: Business_Partners-destination
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: destination
+      service-plan: lite
